@@ -15,50 +15,7 @@ label splashscreen:
 
 
 label start:
-
     $ save_name = "Prologue"
-
-    scene schoolhall_rubble
-    
-    show n14 full:
-        zoom 0.2
-    show n15 full:
-        zoom 0.2
-    show n16 full:
-        zoom 0.2
-
-    show n10 full:
-        xpos 1381 ypos 960 zoom 0.3
-    show n13 full:
-        zoom 0.3
-
-    show n09 full:
-        zoom 0.3
-    show n08 full:
-        zoom 0.3
-    
-    show n06 full:
-        zoom 0.35
-    show n07 full:
-        zoom 0.35
-    
-    show n01 full:
-        zoom 0.4
-    show n11 full:
-        zoom 0.4
-    
-    show n12 full:
-        zoom 0.5
-    show n03 full:
-        zoom 0.5
-
-    show n02 full:
-        zoom 0.5
-    show n04 full:
-        zoom 0.5 
-
-    n02 "testing testing"
-
     scene school_cool with fade
 
 
