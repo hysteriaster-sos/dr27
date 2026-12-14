@@ -29,21 +29,26 @@ init:
 image box n02 inform = "images/box/box_02_inform.png" 
 image box n02 observe = "images/box/box_02_observe.png" 
 image box n02 smile = "images/box/box_02_smile.png" 
-
 image box n06 = "images/box/box_06_default.png" 
 image box n06 pout = "images/box/box_06_pout.png" 
 image box n06 shock = "images/box/box_06_shock.png" 
 image box n06 whine= "images/box/box_06_whine.png" 
 image box n06 scream= "images/box/box_06_scream.png"
-
 image box n08 concern= "images/box/box_08_concern.png" 
 image box n08 = "images/box/box_08_default.png" 
 image box n08 suggest= "images/box/box_08_suggest.png" 
 image box n08 think= "images/box/box_08_think.png" 
-
 image box n09 = "images/box/box_09_default.png"
 image box n09 cat = "images/box/box_09_cat.png"
+image box n13 = "images/box/box_13_default.png"
+image box n13 power= "images/box/box_13_power.png"
+image box n13 shock= "images/box/box_13_shock.png"
 
+image n05 box = "images/05/05_default_box.png"
+image n05 concern box = "images/05/05_concern_box.png"
+image n05 depressed box = "images/05/05_depressed_box.png"
+image n05 pensive box = "images/05/05_pensive_box.png"
+image n05 srs box = "images/05/05_srs_box.png"
 
 image n01 = "images/01/01_default.png"
 image n01 smile = "images/01/01_smile.png"
@@ -67,6 +72,7 @@ image n03 pity = "images/03/03_pity.png"
 image n03 sweat= "images/03/03_sweat.png"
 image n03 judge = "images/03/03_judge.png"
 image n03 pout = "images/03/03_pout.png"
+image n03 cry = "images/03/03_cry.png"
 image n03 full = "images/03/03_full.png"
 
 image n04 = "images/04/04_away.png"
@@ -91,9 +97,12 @@ image n06 shock = "images/06/06_shock.png"
 image n06 observe= "images/06/06_observe.png"
 image n06 scream = "images/06/06_scream.png"
 image n06 egg = "images/06/06_egg.png"
+image n06 whine = "images/06/06_whine.png"
 image n06 full = "images/06/06_full.png"
 
 image n07 = "images/07/07_rbf.png"
+image n07 disgust= "images/07/07_disgust.png"
+image n07 smile= "images/07/07_smile.png"
 image n07 away = "images/07/07_away.png"
 image n07 egg = "images/07/07_egg.png"
 image n07 distress = "images/07/07_distress.png"
@@ -165,6 +174,9 @@ image n15 full = "images/15/15_full.png"
 image n16 = "images/16/16_default.png"
 image n16 eyes = "images/16/16_eyes.png"
 image n16 full = "images/16/16_full.png"
+
+image n17 = "images/mc/n17.png"
+image ms = "images/mc/ms.png"
 
 image mc = "images/mc/mc_default.png"
 image mc angry = "images/mc/mc_angry.png"
@@ -333,27 +345,47 @@ screen hall_investigation():
 screen cookery_room_1():
     imagebutton:
         focus_mask True
-        idle Transform("images/ev/corpse.png")
-        hover Transform("images/corpse_hover.png")
+        idle Transform("images/bg/counter.png")
+        hover Transform("images/bg/counter_hover.png")
         action Jump("counter")
     imagebutton:
+        xpos 1381
+        ypos 960
         focus_mask True
-        idle Transform("images/ev/corpse.png")
-        hover Transform("images/ev/corpse_hover.png")
+        idle Transform("images/01/01_full.png",zoom= 0.3)
+        hover Transform("images/01/01_full.png",zoom= 0.3)
         at sprite_entrance
         action Jump("kirsten_body")
 
 screen counter_1():
     imagebutton:
         focus_mask True
-        idle "images/skip.png"
-        hover "images/skip.png"
-        action Jump(cookery_room_1)
+        idle "images/bg/tray.png"
+        hover "images/bg/tray_hover.png"
+        action Jump("cookie_tray")
+    imagebutton:
+        focus_mask True
+        idle "images/bg/pan.png"
+        hover "images/bg/pan_hover.png"
+        action Jump("pan")
+    imagebutton:
+        focus_mask True
+        idle "images/bg/saucer.png"
+        hover "images/bg/saucer_hover.png"
+        action Jump("saucer")
 
 screen body_investigation_1():
     imagebutton:
-        action Jump("blade")
+        xpos 100
+        focus_mask True
+        idle Transform("images/ev/blade.png")
+        hover Transform("images/ev/blade.png")
+        action Jump("knife")
     imagebutton:
+        xpos 1000
+        focus_mask True
+        idle Transform("images/ev/bloody_handbook.png")
+        hover Transform("images/ev/bloody_handbook.png")
         action Jump("ehandbook")
 
 screen chemistry_lab_3():
@@ -374,7 +406,7 @@ screen chemistry_lab_3():
         at sprite_entrance
         action Jump("lukas_diyon_1")  
     imagebutton:
-        xpos 1100
+        xpos 450
         ypos 980
         focus_mask True
         idle Transform("images/10/10_full.png",zoom= 0.3)
@@ -391,3 +423,39 @@ screen chemistry_lab_3():
         idle "images/skip.png"
         hover "images/skip.png"
         action Jump("chemistrylab_cont")
+
+screen room_investigation():
+    imagebutton:
+        xpos 381
+        ypos 1000
+        focus_mask True
+        idle Transform("images/02/02_full.png",zoom= 0.3)
+        hover Transform("images/02/02_full.png",zoom= 0.3)
+        at sprite_entrance
+        action Jump("aster_1")   
+    imagebutton:
+        xpos 1100
+        ypos 980
+        focus_mask True
+        idle Transform("images/13/13_full.png",zoom= 0.3)
+        hover Transform("images/13/13_full.png",zoom= 0.3)
+        at sprite_entrance
+        action Jump("param_body")  
+    imagebutton:
+        xpos 450
+        ypos 980
+        focus_mask True
+        idle Transform("images/14/14_full.png",zoom= 0.3, rotate=90)
+        hover Transform("images/14/14_full.png",zoom= 0.3,rotate=90)
+        at sprite_entrance
+        action Jump("param_body") 
+    imagebutton:
+        focus_mask True
+        idle Transform("images/bg/bag.png")
+        hover Transform("images/bg/bag_hover.png")
+        action Jump("bag")
+    imagebutton:
+        focus_mask True
+        idle "images/skip.png"
+        hover "images/skip.png"
+        action Jump("room_cont")
