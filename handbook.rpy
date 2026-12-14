@@ -1,4 +1,4 @@
-## The Monopad.
+## The E-Handbook (Monopad).
 ##
 ## A case file the school writes, not a tool the player owns. Read-only by
 ## design: no notes, no counters, no editing. The story fills it.
@@ -15,21 +15,32 @@
 
 define handbook_hotkey_key = "K_h"
 
-define hb_font_display = "fonts/doctor_punk.otf"
+define hb_font_display = "fonts/elegant_typewriter/ELEGANT TYPEWRITER Bold.ttf"
 
 define hb_font_body = "fonts/elegant_typewriter/ELEGANT TYPEWRITER Regular.ttf"
 
 define hb_sections = [
-    ("students", "Student profiles"),
-    ("evidence", "Evidence log"),
-    ("map", "Map system"),
-    ("rules", "School rules"),
+    ("students", "Student Profiles", "Profiles"),
+    ("evidence", "Evidence", "Evidence"),
+    ("map", "Map System", "Map"),
+    ("rules", "School Rules", "Rules"),
 ]
+
+default hb_section = "students"
+default hb_student_index = 0
+default hb_evidence_index = 0
+default hb_floor_index = 0
 
 
 init python:
     if "handbook_hotkey" not in config.overlay_screens:
         config.overlay_screens.append("handbook_hotkey")
+
+    def hb_section_title(sid):
+        for i, title, short in hb_sections:
+            if i == sid:
+                return title
+        return "Handbook"
 
 
 screen handbook_hotkey():
@@ -41,66 +52,99 @@ screen handbook():
     modal True
     zorder 150
 
-    default section = "students"
-
     key "game_menu" action Hide("handbook")
 
-    add Solid("#0b0b0f")
+    add Solid("#000000")
 
-    ## The rail. Section names come from hb_sections so the order lives in one
-    ## place, next to the pages that answer them.
+    ## Header band.
+    frame:
+        style "hb_header"
+        xpos 280
+        ypos 0
+        xsize 1640
+        ysize 120
+
+    text ("E-Handbook: " + hb_section_title(hb_section)):
+        style "hb_header_title"
+        xpos 330
+        ypos 28
+
+    hbox:
+        style_prefix "hb_close"
+        xpos 1770
+        ypos 34
+
+        textbutton "Close" action Hide("handbook")
+
+    ## Dashed pink rule under the header.
+    fixed:
+        xpos 296
+        ypos 120
+        xsize 1600
+        ysize 6
+
+        add Tile("gui/handbook/dash.png")
+
+    ## Left rail with one circle per section.
     frame:
         style "hb_rail"
         xpos 0
         ypos 0
-        xsize 340
+        xsize 280
         ysize 1080
 
         vbox:
-            xpos 38
-            ypos 54
-            xsize 264
-            spacing 0
+            xpos 55
+            ypos 34
+            spacing 2
 
-            text "ROSARY HILL" style "hb_kicker"
-            text "HANDBOOK" style "hb_title"
+            text "ROSARY HILL" style "hb_rail_kicker"
+            text "E-HANDBOOK" style "hb_rail_kicker" color "#ffffff"
 
-            null height 16
+        vbox:
+            xpos 65
+            ypos 154
 
-            text "Property of the school office. Staff write the entries." style "hb_note"
+            for i, (sid, title, short) in enumerate(hb_sections):
 
-            null height 48
+                vbox:
+                    spacing 2
 
-            vbox:
-                style_prefix "hb_nav"
-                spacing 2
+                    button:
+                        style "hb_circle_button"
+                        xsize 150
+                        ysize 150
+                        action SetVariable("hb_section", sid)
 
-                for sid, name in hb_sections:
-                    textbutton name action SetScreenVariable("section", sid)
+                        fixed:
+                            xsize 150
+                            ysize 150
 
-            null height 46
+                            if hb_section == sid:
+                                add "gui/handbook/nav_on.png" zoom 0.882
+                            else:
+                                add "gui/handbook/nav_ring.png" zoom 0.882
 
-            text "H closes this file." style "hb_footnote"
+                            text ("%02d" % (i + 1)):
+                                style "hb_circle_number"
+                                xalign 0.5
+                                yalign 0.5
 
-    vbox:
-        style_prefix "hb_close"
-        xpos 1690
-        ypos 44
+                    text short style "hb_circle_label" xalign 0.5
 
-        textbutton "Close" action Hide("handbook")
+                null height 18
 
-    frame:
-        style "hb_page"
-        xpos 340
-        ypos 0
-        xsize 1580
-        ysize 1080
+        text "H closes this file.":
+            style "hb_rail_footnote"
+            xpos 55
+            ypos 1020
 
-        if section == "students":
-            use hb_page_students
-        elif section == "evidence":
-            use hb_page_evidence
-        elif section == "map":
-            use hb_page_map
-        else:
-            use hb_page_rules
+    ## The page.
+    if hb_section == "students":
+        use hb_page_students
+    elif hb_section == "evidence":
+        use hb_page_evidence
+    elif hb_section == "map":
+        use hb_page_map
+    else:
+        use hb_page_rules

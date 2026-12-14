@@ -1,231 +1,453 @@
-## Handbook contents.
+## E-Handbook contents.
 ##
-## Everything here is written by the school, not by the player. The player can
-## read it and nothing else: no editing, no notes, no counters.
+## Everything in here comes from the project documents: the student roster and
+## descriptions from the character sheet, the Chapter 1 evidence from the case
+## file, the floor list from the school layout. Nothing here is invented.
 ##
-## Two students have entries because two students have been met in script.rpy.
-## The other four have names on the register and nothing else, so their entries
-## say so rather than inventing birthdays and talents.
-##
-## Portraits are cropped from the existing sprites by their alpha bounds, so
-## they stay correct if the art is replaced with the same framing.
-## Evidence shots are the project's own backgrounds at thumbnail size.
+## Where a document leaves a line blank, the blank is shown as it is. Where a
+## chapter has no entries yet, the entry says "Not yet logged" instead of
+## guessing. The player only reads this file; the story fills it in.
 
-define hb_portrait_lythan = Transform("images/06_default.png", crop=(105, 43, 896, 1037), zoom=0.279)
+## Portraits. Sprites are 1000x1080, so each one gets the zoom that fits the
+## portrait window. Characters with no art yet fall back to their monogram.
 
-define hb_portrait_ezra = Transform("images/05_default.png", crop=(1069, 51, 627, 1029), zoom=0.369)
+define hb_p_kirsten = Transform("images/01/01_default.png", zoom=0.62, yalign=1.0)
+define hb_p_aster = Transform("images/02/02_observe.png", zoom=0.62, yalign=1.0)
+define hb_p_zoe = Transform("images/03/03_default.png", zoom=0.62, yalign=1.0)
+define hb_p_ezra = Transform("images/04/04_default_sprite.png", zoom=0.62, yalign=1.0)
+define hb_p_lythan = Transform("images/05/05_sprite.png", zoom=0.62, yalign=1.0)
+define hb_p_yuri = Transform("images/06/06_observe.png", zoom=0.62, yalign=1.0)
+define hb_p_chloe = Transform("images/07/07_rbf.png", zoom=0.62, yalign=1.0)
+define hb_p_lukas = Transform("images/08/08_chill.png", zoom=0.62, yalign=1.0)
+define hb_p_max = Transform("images/09/09_default.png", zoom=0.62, yalign=1.0)
+define hb_p_ranip = Transform("images/10/10_default.png", zoom=0.62, yalign=1.0)
+define hb_p_zach = Transform("images/11/11_default.png", zoom=0.62, yalign=1.0)
+define hb_p_drix = Transform("images/12/12_default.png", zoom=0.62, yalign=1.0)
+define hb_p_shubhum = Transform("images/13/13_default.png", zoom=0.62, yalign=1.0)
+define hb_p_param = Transform("images/14/14_default.png", zoom=0.62, yalign=1.0)
+define hb_p_ben = Transform("images/15/15_default.png", zoom=0.62, yalign=1.0)
+define hb_p_diyon = Transform("images/16/16_default.png", zoom=0.62, yalign=1.0)
+
 
 define hb_students = [
     {
-        "name": "Lythan",
-        "initial": "L",
-        "talent": "Ultimate Writer",
-        "birthday": "Born 4 March",
-        "portrait": hb_portrait_lythan,
-        "paragraphs": [
-            "Writes. Says he wants a book of his own in print before he leaves, and says it the way people describe something they have not started.",
-            "Came through the gates on the first morning with one bag and a folded page of notes he did not show anyone. Eleven minutes passed between the gates and the classroom door, which is longer than the walk takes.",
-            "Found in Classroom 4-B. He can describe the gates in detail. Everything between the gates and that room is missing.",
-        ],
-    },
-    {
-        "name": "Ezra",
-        "initial": "E",
-        "talent": "Talent unrecorded",
-        "birthday": "Born 17 October",
-        "portrait": hb_portrait_ezra,
-        "paragraphs": [
-            "Gave her name and stopped. Four minutes of nothing followed, and she spent them watching the door.",
-            "Sits with her back to a wall. Counts the people who come into a room, and does it without turning her head.",
-            "The handbook keeps a line for a talent. The line is empty, and nobody has asked her to fill it.",
-        ],
-    },
-    {
+        "number": "01",
         "name": "Kirsten",
         "initial": "K",
-        "talent": "Talent unrecorded",
-        "birthday": "Birthday not on file",
-        "portrait": None,
+        "talent": "Ultimate Baker",
+        "birthday": "April 26",
+        "status": "Alive",
+        "portrait": hb_p_kirsten,
         "paragraphs": [
-            "Name on the register. Nothing recorded beyond the name.",
+            "She's nervous, but still manages to be rather happy-go-lucky. She's also considerate and understanding.",
         ],
     },
     {
+        "number": "02",
         "name": "Aster",
         "initial": "A",
-        "talent": "Talent unrecorded",
-        "birthday": "Birthday not on file",
-        "portrait": None,
+        "talent": "Ultimate Designer",
+        "birthday": "June 2",
+        "status": "Alive",
+        "portrait": hb_p_aster,
         "paragraphs": [
-            "Name on the register. Nothing recorded beyond the name.",
+            "They seem to prefer being the quiet observer rather than taking the lead. But they're knowledgeable, and their insight can be quite valuable.",
         ],
     },
     {
+        "number": "03",
         "name": "Zoe",
         "initial": "Z",
-        "talent": "Talent unrecorded",
-        "birthday": "Birthday not on file",
-        "portrait": None,
+        "talent": "Ultimate Makeup Artist",
+        "birthday": "April 4",
+        "status": "Alive",
+        "portrait": hb_p_zoe,
         "paragraphs": [
-            "Name on the register. Nothing recorded beyond the name.",
+            "She's a lot tougher than she looks. She's friendly, but she loves a good argument and isn't afraid of speaking her mind, regardless of how others might feel.",
         ],
     },
     {
+        "number": "04",
+        "name": "Ezra",
+        "initial": "E",
+        "talent": "Ultimate ???",
+        "birthday": "???",
+        "status": "Alive",
+        "portrait": hb_p_ezra,
+        "paragraphs": [
+            "She's quiet, but kind.",
+        ],
+    },
+    {
+        "number": "05",
+        "name": "Lythan",
+        "initial": "L",
+        "talent": "Ultimate Author",
+        "birthday": "DEcember 67th",
+        "status": "Alive",
+        "portrait": hb_p_lythan,
+        "paragraphs": [
+            "It's you!",
+            "I don't think there's anything overly memorable about me. I just like to write stories, and hope to publish a book of my own one day.",
+        ],
+    },
+    {
+        "number": "06",
+        "name": "Yuri",
+        "initial": "Y",
+        "talent": "Ultimate Pilot",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_yuri,
+        "paragraphs": [
+            "He's loud, and he knows how to cheer people up quickly. He could be quite useful if conflict breaks out among the group. He's also kind of funny, and really gay.",
+        ],
+    },
+    {
+        "number": "07",
+        "name": "Chloe",
+        "initial": "C",
+        "talent": "Ultimate Charity Volunteer",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_chloe,
+        "paragraphs": [
+            "She's shy, and reserved. It looks like she always has a lot on her mind too.",
+        ],
+    },
+    {
+        "number": "08",
+        "name": "Lukas",
+        "initial": "L",
+        "talent": "Ultimate Nurse",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_lukas,
+        "paragraphs": [
+            "He doesn't like speaking out, but he's quite good at taking the lead. He also seems to get along with everyone, which would make him a good mediator.",
+        ],
+    },
+    {
+        "number": "09",
+        "name": "Max",
+        "initial": "M",
+        "talent": "Ultimate Shooter",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_max,
+        "paragraphs": [
+            "He's awkward, but warms up well to others. It feels like he's always on the lookout for something, whether it's a threat or not.",
+        ],
+    },
+    {
+        "number": "10",
+        "name": "Ranip",
+        "initial": "R",
+        "talent": "Ultimate Conspiracy Theorist",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_ranip,
+        "paragraphs": [
+            "Also known as Astravore.",
+            "He's delusional, but he strongly defends his beliefs and is happy when others show interest in what he has to say. Maybe one of his theories isn't so absurd.",
+        ],
+    },
+    {
+        "number": "11",
         "name": "Zach",
         "initial": "Z",
-        "talent": "Talent unrecorded",
-        "birthday": "Birthday not on file",
+        "talent": "Ultimate Artist",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_zach,
+        "paragraphs": [
+            "He's introverted, and seems to prefer spending his time drawing alone than interacting with others.",
+        ],
+    },
+    {
+        "number": "12",
+        "name": "Drix",
+        "initial": "D",
+        "talent": "Ultimate Speed Eater",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_drix,
+        "paragraphs": [
+            "He's helpful, and seems to be just the kind of person that anyone can rely on.",
+        ],
+    },
+    {
+        "number": "13",
+        "name": "Shubhum",
+        "initial": "S",
+        "talent": "Ultimate Cyborg",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_shubhum,
+        "paragraphs": [
+            "He doesn't appear to be that comfortable around others, but he doesn't let that stop him from talking to the others.",
+        ],
+    },
+    {
+        "number": "14",
+        "name": "Param",
+        "initial": "P",
+        "talent": "Ultimate Entrepreneur",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_param,
+        "paragraphs": [
+            "He's good at taking control of the situation, and doesn't like letting his emotions get in the way. The situation is obviously weighing on him too though.",
+        ],
+    },
+    {
+        "number": "15",
+        "name": "Ben",
+        "initial": "B",
+        "talent": "Ultimate Musician",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_ben,
+        "paragraphs": [
+            "He seems to prefer keeping his thoughts to himself. But when push comes to shove, he's willing to take charge as well.",
+        ],
+    },
+    {
+        "number": "16",
+        "name": "Diyon",
+        "initial": "D",
+        "talent": "Ultimate Doctor",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": hb_p_diyon,
+        "paragraphs": [
+            "He's hard to read, and appears to be perpetually annoyed. He doesn't seem to be hostile towards anyone though.",
+        ],
+    },
+    {
+        "number": "17",
+        "name": "Sean",
+        "initial": "S",
+        "talent": "Ultimate ???",
+        "birthday": "Not on file",
+        "status": "Deceased",
         "portrait": None,
         "paragraphs": [
-            "Name on the register. Nothing recorded beyond the name.",
+            "He introduced himself, but the ceiling of the hall came down before he could finish saying his talent.",
+        ],
+    },
+    {
+        "number": "18",
+        "name": "Monosean",
+        "initial": "MS",
+        "talent": "Bear",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": None,
+        "paragraphs": [
+            "Once just a student named \"Sean\". He doesn't seem to be willing to talk to anyone, whether that's because of his new appearance or not is unclear.",
+        ],
+    },
+    {
+        "number": "19",
+        "name": "Monochang",
+        "initial": "MC",
+        "talent": "Bear",
+        "birthday": "Not on file",
+        "status": "Alive",
+        "portrait": None,
+        "paragraphs": [
+            "It's unclear what her motives are. She seems to only care about entertainment, but also likes to control our actions, and carry out disciplinary acts.",
         ],
     },
 ]
 
+
+## Chapter 1, as written in the case file. The blanks are the document's own.
 define hb_evidence = [
     {
         "ref": "E-01",
-        "title": "Gas ring, left open",
-        "where": "Cookery room, chapter 1",
-        "shot": Transform("images/cookeryroom_stove.png", zoom=0.0833),
-        "body": "The rear ring on the range is lit at a quarter turn and there is no pan on it. The dial is worn smooth where a thumb would sit, and the wall behind the burner is warm to the back of the hand.",
+        "title": "Bag of Cookies",
+        "where": "Kirsten's room",
+        "shot": None,
+        "body": "A bag of velvet cookies found in Kirsten's room. Emits a delicious aroma fit for the Ultimate Baker.",
     },
     {
         "ref": "E-02",
-        "title": "Reagent shelf, third row",
-        "where": "Chemistry lab, chapter 1",
-        "shot": Transform("images/chemlab.png", zoom=0.0833),
-        "body": "Eleven bottles and twelve labels. The gap sits on the third row, between the acetone and the distilled water. Clean patch on the shelf, a line of dust around it, and the bottle that should be there is not.",
+        "title": "Fire Extinguisher",
+        "where": "Next to Param's body",
+        "shot": None,
+        "body": "A fire extinguisher was found next to Param's body at the scene of the crime. The back of it is bloody.",
     },
     {
         "ref": "E-03",
-        "title": "Bench, wiped down",
-        "where": "Chemistry lab, chapter 1",
-        "shot": Transform("images/chemlab_table.png", zoom=0.0833),
-        "body": "Only clean surface in the room. The cloth folded at the end of it is still damp. A beaker ring sits under the cloth, so the bench was cleaned while the beaker was still on it and the beaker was moved afterwards.",
+        "title": "Monokuma File #1",
+        "where": "Issued by Monochang",
+        "shot": None,
+        "body": "The victims of this case were Kirsten, the Ultimate Baker, and Param, the Ultimate Entrepreneur.\n\nThe victims' bodies were discovered in the _____.\n\nThe estimated time of death was ____ PM.\n\nKirsten sustained blunt force injury to the back of her neck. Her nape was fractured at the moment of impact.",
     },
     {
         "ref": "E-04",
-        "title": "Range hood, grease trail",
-        "where": "Cookery room, chapter 1",
-        "shot": Transform("images/cookeryroom.png", zoom=0.0833),
-        "body": "Four fingers through the grease along the lower edge of the hood. The trail runs toward the door and stops at the third tile, where the floor has been washed and the grout has not dried.",
+        "title": "Recipe Book",
+        "where": "Cookery room",
+        "shot": None,
+        "body": "A recipe book that contains the steps on how to bake red velvet cookies. The first step is missing.",
     },
     {
         "ref": "E-05",
-        "title": "East gate, latch",
-        "where": "School gates, chapter 1",
-        "shot": Transform("images/schoolhall_entrance.png", zoom=0.0833),
-        "body": "Latch down, gate shut. The bolt is bright along one edge, filed recently enough that the filings are still on the step. The gate was never locked. It was kept shut.",
+        "title": "Bottle of Poison",
+        "where": "Home Economics room",
+        "shot": None,
+        "body": "A bottle of poison found in the Home Economics room. The label has been scratched away.",
     },
     {
         "ref": "E-06",
-        "title": "Stage curtain, torn",
-        "where": "Hall and stage, chapter 2",
-        "shot": Transform("images/schoolhall_stage.png", zoom=0.0833),
-        "body": "A tear two hands wide at shoulder height, edges frayed outward rather than cut. The curtain was pulled from behind. Whatever went through it did not come back the same way.",
+        "title": "Lukas' Account",
+        "where": "Witness statement",
+        "shot": None,
+        "body": "Param met with Lukas on the night of his death.",
     },
     {
         "ref": "E-07",
-        "title": "The building, 04:12",
-        "where": "East gate, chapter 2",
-        "shot": Transform("images/school_corrupted.png", zoom=0.0833),
-        "body": "Taken from the east gate at four in the morning. The roofline in the frame sits a storey higher than the roofline behind the camera. The longer you compare the two, the less they agree.",
+        "title": "Ezra's Account",
+        "where": "Witness statement",
+        "shot": None,
+        "body": "Ezra found Zoe and Kirsten talking in the middle of the night.",
     },
     {
         "ref": "E-08",
-        "title": "Not yet logged",
-        "where": "Hall and stage, chapter 2",
+        "title": "Not Yet Logged",
+        "where": "Chapter 2",
         "shot": None,
         "body": "",
     },
     {
         "ref": "E-09",
-        "title": "Not yet logged",
-        "where": "East wing, chapter 3",
+        "title": "Not Yet Logged",
+        "where": "Chapter 3",
+        "shot": None,
+        "body": "",
+    },
+    {
+        "ref": "E-10",
+        "title": "Not Yet Logged",
+        "where": "Chapter 4",
+        "shot": None,
+        "body": "",
+    },
+    {
+        "ref": "E-11",
+        "title": "Not Yet Logged",
+        "where": "Chapter 5",
+        "shot": None,
+        "body": "",
+    },
+    {
+        "ref": "E-12",
+        "title": "Not Yet Logged",
+        "where": "Chapter 6",
         "shot": None,
         "body": "",
     },
 ]
 
+
+## The school rules, as Monochang announced them.
 define hb_rules = [
     {
         "number": "1",
-        "text": "Students live on the school grounds for the whole term. The gates are shut at night and watched through the day. Nobody leaves before the last day, and the last day is set by the school.",
+        "text": "Your curfew is at 10PM every night. Please be aware that you are not allowed into other people's dorms, even if you are the same gender.",
     },
     {
         "number": "2",
-        "text": "Curfew is 22:00. Rooms are checked at 22:30. A bed with nobody in it is recorded as a missing student.",
+        "text": "Each of you have your own dorms, matching your class number.",
     },
     {
         "number": "3",
-        "text": "The cookery room and the laboratories are staff areas. A student found in either after hours is reported to the office, and the office decides what follows.",
-    },
-    {
-        "number": "4",
-        "text": "The east corridor is walked in twos after dark.",
-    },
-    {
-        "number": "5",
-        "text": "Damage to school property is repaired from the allowance of the student responsible. The school sets the cost of the repair.",
-    },
-    {
-        "number": "6",
-        "text": "The roof is out of bounds to all students at all hours.",
-        "amendment": "Amended 4 November. The rooftop door is now padlocked. The rule did not change. The door did.",
-    },
-    {
-        "number": "7",
-        "text": "The handbook belongs to the school. Staff write the entries. A student may ask for a correction in writing and the office answers within the week.",
-    },
-    {
-        "number": "8",
-        "text": "A student who sees a rule broken reports it before the next meal.",
-    },
-    {
-        "number": "9",
-        "text": "At assembly, students answer to their talent before their name.",
+        "text": "Students who stay out past 10PM are breaking school rules and will be punished. There is no excuse.",
     },
 ]
 
+define hb_rules_unposted = "No other rule has been posted yet."
+
+
+## The school layout. Floor listing only; room notes are not written yet.
 define hb_floors = [
     {
-        "label": "Floor 4",
-        "plan": Transform("images/p_f4_floorplan.png", zoom=0.30),
-        "caption": "Classroom floor. Laboratories on the north side, staff rooms along the south corridor.",
-        "rooms": [
-            {"name": "Staff room", "note": "Six chairs and a kettle that is still warm. The noticeboard holds a timetable with one name inked out."},
-            {"name": "Chemistry lab", "note": "Two rows of benches and eleven bottles on the shelf. The windows are painted over on the inside, which is not something the school does."},
-            {"name": "Library", "note": "Chained from the corridor side. The librarian desk is in there, and so is the key."},
-            {"name": "Classroom 4-B", "note": "Desks pushed back against the walls. Fourteen chairs for a class of six. The window opens a hand width and stops there."},
-            {"name": "Stairwell A", "note": "The stairs turn at a half landing. Paint on the handrail is worn through where a lot of hands have held it."},
-            {"name": "Faculty office", "note": "Locked, then unlocked. Two mugs on the desk, both cold, both still full."},
-        ],
+        "label": "Floor 7",
+        "plan": None,
+        "caption": "No rooms recorded.",
+        "rooms": [],
+    },
+    {
+        "label": "Floor 6",
+        "plan": None,
+        "caption": "No rooms recorded.",
+        "rooms": [],
     },
     {
         "label": "Floor 5",
-        "plan": Transform("images/p_f5_floorplan.png", zoom=0.30),
-        "caption": "Cookery, the hall, and the rooms the school leaves off the tour.",
+        "plan": Transform("images/p_f5_floorplan.png", zoom=0.34),
+        "caption": "Room notes have not been logged yet.",
         "rooms": [
-            {"name": "Cookery room", "note": "Ranges along the north wall, one of them lit. The fridge does not shut on its own and nobody has come to fix it."},
-            {"name": "Hall and stage", "note": "Stage at the far end, curtain shut. Three hundred seats and no assembly called since term began."},
-            {"name": "Storage", "note": "Shelves to the ceiling. The inventory by the door lists forty-one items and thirty-nine are there."},
-            {"name": "Infirmary", "note": "Six beds, five made. The sixth has been slept in and left."},
-            {"name": "Stairwell B", "note": "Same turn as Stairwell A. The half landing window looks out on the east wing instead of the gates."},
-            {"name": "Roof access", "note": "One door, one padlock, one sign that repeats rule six. Nobody has been up there since term began."},
+            {"name": "Library", "note": ""},
+            {"name": "Needlework room", "note": ""},
+            {"name": "Art Room", "note": ""},
+            {"name": "Cookery Room", "note": ""},
+            {"name": "Chemistry Lab", "note": ""},
+            {"name": "Biology Lab", "note": ""},
+            {"name": "Physics Lab", "note": ""},
+            {"name": "Music Room", "note": ""},
         ],
     },
     {
-        "label": "Grounds",
-        "plan": None,
-        "caption": "Outside the main building. The gates are the only way off the site.",
+        "label": "Floor 4",
+        "plan": Transform("images/p_f4_floorplan.png", zoom=0.34),
+        "caption": "Room notes have not been logged yet.",
         "rooms": [
-            {"name": "School gates", "note": "Two piers, an iron gate, a gatehouse window with a light on. The bolt has been filed."},
-            {"name": "Courtyard", "note": "Paving in a ring around a dry fountain. Six students could stand in it and not touch each other."},
-            {"name": "East garden", "note": "Knot beds and a bench. The gravel has been raked into lines that do not follow the path."},
-            {"name": "Gatehouse", "note": "One room, one window, one clock that runs four minutes slow."},
-            {"name": "East wing", "note": "Bricked at the join with the main corridor. The brick is newer than the wall around it."},
-            {"name": "Playing field", "note": "Marked out for a game that needs more players than the school has."},
+            {"name": "Chapel", "note": ""},
+            {"name": "Dance Room", "note": ""},
         ],
+    },
+    {
+        "label": "Floor 3",
+        "plan": None,
+        "caption": "Room notes have not been logged yet.",
+        "rooms": [
+            {"name": "Chapel", "note": ""},
+            {"name": "Computer Room", "note": ""},
+        ],
+    },
+    {
+        "label": "Floor 2",
+        "plan": None,
+        "caption": "Room notes have not been logged yet.",
+        "rooms": [
+            {"name": "Teacher's room", "note": ""},
+            {"name": "Dorms", "note": ""},
+        ],
+    },
+    {
+        "label": "Floor 1",
+        "plan": None,
+        "caption": "Room notes have not been logged yet.",
+        "rooms": [
+            {"name": "Hall", "note": ""},
+            {"name": "Infirmary", "note": ""},
+        ],
+    },
+    {
+        "label": "Ground floor",
+        "plan": None,
+        "caption": "Room notes have not been logged yet.",
+        "rooms": [
+            {"name": "Hall", "note": ""},
+        ],
+    },
+    {
+        "label": "Basement",
+        "plan": None,
+        "caption": "Everything that escapes the school's campus is completely blocked off with a black wall.",
+        "rooms": [],
     },
 ]

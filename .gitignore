@@ -1,0 +1,22 @@
+# Ren'Py build output and local state
+cache/
+*.rpyc
+*.rpyb
+log.txt
+errors.txt
+traceback.txt
+saves/
+.testsave/
+.diag/
+.playtest/
+.captest/
+shots/
+lint_out.txt
+
+# SDK / editor
+__pycache__/
+.vscode/
+
+# OS junk
+Thumbs.db
+desktop.ini

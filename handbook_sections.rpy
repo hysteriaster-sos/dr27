@@ -1,190 +1,288 @@
-## The four pages of the handbook.
+## The four pages of the E-Handbook.
 ##
-## Each page is a heading, one line of framing, and a scrollable body. They are
-## used from handbook.rpy, so they hold no state of their own.
+## Each page reads the selection from the store (set in handbook.rpy) and the
+## content from handbook_data.rpy, so they hold no state of their own.
 
 screen hb_page_students():
 
-    vbox:
-        xpos 54
-        ypos 46
-        xsize 1470
-        spacing 16
+    $ st = hb_students[hb_student_index]
 
-        text "Student profiles" style "hb_section"
-        text "Six names on the register. Two have been spoken to." style "hb_lead"
+    ## Student selector strip.
+    hbox:
+        xpos 320
+        ypos 156
+        spacing 4
 
-        viewport:
-            ysize 820
-            scrollbars "vertical"
-            mousewheel True
-            draggable True
+        for i, s in enumerate(hb_students):
+
+            textbutton s["number"]:
+                style "hb_tab"
+                xsize 74
+                ysize 50
+
+                if i == hb_student_index:
+                    background Frame("gui/handbook/tab_on.png", 14, 14)
+                else:
+                    background Frame("gui/handbook/tab_idle.png", 14, 14)
+
+                hover_background Frame("gui/handbook/tab_hover.png", 14, 14)
+                action SetVariable("hb_student_index", i)
+
+    ## Profile card.
+    frame:
+        style "hb_card"
+        xpos 320
+        ypos 232
+        xsize 1560
+        ysize 812
+
+        fixed:
+            xsize 1560
+            ysize 812
+
+            frame:
+                style "hb_portrait"
+                xpos 34
+                ypos 34
+                xsize 500
+                ysize 744
+
+                fixed:
+                    xsize 500
+                    ysize 744
+                    clipping True
+
+                    if st["portrait"]:
+                        add st["portrait"] xalign 0.5 yalign 1.0
+                    else:
+                        vbox:
+                            xalign 0.5
+                            yalign 0.5
+                            spacing 6
+
+                            text st["initial"] style "hb_monogram_text" xalign 0.5
+                            text "No portrait on file.":
+                                style "hb_meta"
+                                color "#8a0b5c"
+                                xalign 0.5
+
+            text st["number"]:
+                style "hb_number"
+                xpos 1130
+                ypos 430
 
             vbox:
-                xsize 1440
-                spacing 20
+                xpos 580
+                ypos 44
+                xsize 900
+                spacing 10
 
-                for s in hb_students:
+                text st["name"] style "hb_name"
+                text st["talent"] style "hb_talent" xsize 900
 
-                    frame:
-                        style "hb_card"
-                        xsize 1400
+                null height 8
 
-                        hbox:
-                            spacing 28
+                text ("Birthday: " + st["birthday"]) style "hb_meta" xsize 900
+                text ("Status: " + st["status"]) style "hb_meta" xsize 900
 
-                            fixed:
-                                xsize 250
-                                ysize 380
+                null height 22
 
-                                if s["portrait"]:
-                                    add s["portrait"]:
-                                        yalign 1.0
-                                else:
-                                    frame:
-                                        style "hb_monogram"
-                                        xsize 250
-                                        ysize 380
-
-                                        text s["initial"] style "hb_monogram_text"
-
-                            vbox:
-                                xsize 1060
-                                spacing 6
-
-                                text s["name"] style "hb_name"
-                                text s["talent"] style "hb_talent"
-                                text s["birthday"] style "hb_meta"
-
-                                null height 10
-
-                                for p in s["paragraphs"]:
-                                    text p style "hb_body"
+                for p in st["paragraphs"]:
+                    text p style "hb_body" xsize 900
 
 
 screen hb_page_evidence():
 
-    vbox:
-        xpos 54
-        ypos 46
-        xsize 1470
-        spacing 16
+    $ ev = hb_evidence[hb_evidence_index]
 
-        text "Evidence log" style "hb_section"
-        text "Written up by staff. An entry appears once the room has been walked." style "hb_lead"
+    ## Shot of the entry.
+    frame:
+        style "hb_panel"
+        xpos 320
+        ypos 156
+        xsize 640
+        ysize 360
+
+        vbox:
+            spacing 10
+            xsize 578
+
+            text ev["ref"] style "hb_entry_ref"
+            text ev["title"] style "hb_entry_title" xsize 570
+
+            if ev["shot"]:
+                fixed:
+                    xsize 578
+                    ysize 190
+
+                    add ev["shot"] xalign 0.5 yalign 0.5
+            else:
+                text "No photograph on file." style "hb_meta" xsize 570
+
+    ## Written description.
+    frame:
+        style "hb_panel"
+        xpos 320
+        ypos 536
+        xsize 640
+        ysize 508
+
+        vbox:
+            spacing 10
+            xsize 570
+
+            text ev["where"] style "hb_meta" xsize 570
+
+            null height 4
+
+            if ev["body"]:
+                text ev["body"] style "hb_body" xsize 570
+            else:
+                text "Entry not written yet." style "hb_meta" xsize 570
+
+    ## The evidence list.
+    frame:
+        style "hb_panel"
+        xpos 990
+        ypos 156
+        xsize 890
+        ysize 888
 
         viewport:
-            ysize 820
-            scrollbars "vertical"
             mousewheel True
             draggable True
+            scrollbars "vertical"
+            vscrollbar_unscrollable "hide"
 
             vbox:
-                xsize 1440
-                spacing 26
+                spacing 10
 
-                for e in hb_evidence:
+                for i, e in enumerate(hb_evidence):
 
-                    hbox:
-                        spacing 26
+                    textbutton e["title"]:
+                        style "hb_row"
+                        xsize 790
 
-                        if e["shot"]:
-                            fixed:
-                                xsize 160
-                                ysize 90
-
-                                add e["shot"]:
-                                    yalign 0.0
+                        if i == hb_evidence_index:
+                            background Frame("gui/handbook/row_on.png", 22, 22)
                         else:
-                            frame:
-                                style "hb_thumb_empty"
-                                xsize 160
-                                ysize 90
+                            background Frame("gui/handbook/row_idle.png", 22, 22)
 
-                        vbox:
-                            xsize 1200
-                            spacing 6
-
-                            hbox:
-                                spacing 18
-
-                                text e["ref"] style "hb_ref"
-                                text e["title"] style "hb_entry_title"
-
-                            text e["where"] style "hb_meta"
-
-                            if e["body"]:
-                                null height 6
-                                text e["body"] style "hb_body"
+                        hover_background Frame("gui/handbook/row_hover.png", 22, 22)
+                        action SetVariable("hb_evidence_index", i)
 
 
 screen hb_page_map():
 
-    vbox:
-        xpos 54
-        ypos 46
-        xsize 1470
-        spacing 16
+    $ fl = hb_floors[hb_floor_index]
 
-        text "Map system" style "hb_section"
-        text "Floor plans as the office holds them. Rooms are listed under each floor." style "hb_lead"
+    ## Floor selector.
+    hbox:
+        xpos 320
+        ypos 156
+        spacing 8
 
-        viewport:
-            ysize 820
-            scrollbars "vertical"
-            mousewheel True
-            draggable True
+        for i, f in enumerate(hb_floors):
+
+            textbutton f["label"]:
+                style "hb_floor_tab"
+                xsize 148
+                ysize 52
+
+                if i == hb_floor_index:
+                    background Frame("gui/handbook/tab_on.png", 14, 14)
+                else:
+                    background Frame("gui/handbook/tab_idle.png", 14, 14)
+
+                hover_background Frame("gui/handbook/tab_hover.png", 14, 14)
+                action SetVariable("hb_floor_index", i)
+
+    frame:
+        style "hb_panel"
+        xpos 320
+        ypos 232
+        xsize 1560
+        ysize 812
+
+        fixed:
+            xsize 1500
+            ysize 760
+
+            if fl["plan"]:
+                fixed:
+                    xpos 0
+                    ypos 40
+                    xsize 650
+                    ysize 700
+
+                    add fl["plan"] xalign 0.5 yalign 0.5
+            else:
+                frame:
+                    style "hb_thumb"
+                    xpos 10
+                    ypos 60
+                    xsize 620
+                    ysize 620
+
+                    vbox:
+                        xalign 0.5
+                        yalign 0.5
+                        spacing 10
+
+                        text fl["label"] style "hb_entry_title" xalign 0.5
+                        text "Floor plan not on file." style "hb_meta" xalign 0.5
 
             vbox:
-                xsize 1440
-                spacing 44
+                xpos 690
+                ypos 40
+                xsize 810
+                spacing 10
 
-                for f in hb_floors:
+                text fl["label"] style "hb_name"
+                text fl["caption"] style "hb_meta" xsize 780
 
-                    hbox:
-                        spacing 30
+                null height 12
 
-                        if f["plan"]:
-                            add f["plan"]
-                        else:
-                            add Null(width=576)
+                viewport:
+                    ysize 620
+                    mousewheel True
+                    draggable True
+                    scrollbars "vertical"
+                    vscrollbar_unscrollable "hide"
 
-                        vbox:
-                            xsize 780
-                            spacing 4
+                    vbox:
+                        xsize 770
+                        spacing 16
 
-                            text f["label"] style "hb_floor"
-                            text f["caption"] style "hb_meta"
+                        if not fl["rooms"]:
+                            text "No rooms recorded on this floor." style "hb_meta" xsize 740
 
-                            null height 12
+                        for rm in fl["rooms"]:
 
-                            for rm in f["rooms"]:
+                            text rm["name"] style "hb_room"
+                            if rm["note"]:
+                                text rm["note"] style "hb_body" xsize 740
 
-                                text rm["name"] style "hb_room"
-                                text rm["note"] style "hb_room_note"
-
-                                null height 8
+                            null height 4
 
 
 screen hb_page_rules():
 
-    vbox:
-        xpos 54
-        ypos 46
-        xsize 1470
-        spacing 16
-
-        text "School rules" style "hb_section"
-        text "Nine rules, posted in every room. Rule seven explains the rest." style "hb_lead"
+    frame:
+        style "hb_panel"
+        xpos 320
+        ypos 156
+        xsize 1560
+        ysize 888
 
         viewport:
-            ysize 820
-            scrollbars "vertical"
             mousewheel True
             draggable True
+            scrollbars "vertical"
+            vscrollbar_unscrollable "hide"
 
             vbox:
-                xsize 1440
+                xsize 1480
                 spacing 22
 
                 for r in hb_rules:
@@ -195,11 +293,14 @@ screen hb_page_rules():
                         text r["number"] style "hb_rule_number"
 
                         vbox:
-                            xsize 1300
-                            spacing 4
+                            xsize 1330
+                            spacing 6
 
-                            text r["text"] style "hb_body"
+                            text r["text"] style "hb_body" xsize 1300
 
                             if r.get("amendment"):
-                                null height 8
-                                text r["amendment"] style "hb_amendment"
+                                null height 6
+                                text r["amendment"] style "hb_amendment" xsize 1300
+
+                null height 10
+                text hb_rules_unposted style "hb_meta" xsize 1300

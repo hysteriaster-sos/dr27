@@ -221,7 +221,7 @@ label kirsten_1:
 
     camera:
         perspective True 
-        zoom 1.7 xpos 1344 ypos 726
+        zoom 1.7 xpos -1344 ypos -726
     show n01 smile at sprite_show:
         zoom 0.55 anchor(0.5,1.0) xpos 1150 ypos 1080
     n01 "Zoe!! I found two others!"
@@ -248,8 +248,8 @@ label kirsten_1:
     play sound sfx_loud1
     camera:  
         perspective True
-        zoom 1.7 xpos 1344 ypos 726
-        easein_cubic 0.5 pos (2508, 1298) zoom 4
+        zoom 1.7 xpos -1344 ypos -726
+        easein_cubic 0.5 pos (-2508, -1298) zoom 4
     
     show n15 yell at sprite_show:
         zoom 0.19 anchor(0.5,1.0) xpos 840 ypos 604
@@ -270,8 +270,8 @@ label kirsten_1:
 
     camera:  
         perspective True
-        pos (2508, 1298) zoom 4
-        easein_cubic 0.5 zoom 1.7 xpos 1344 ypos 726
+        pos (-2508, -1298) zoom 4
+        easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     
     hide n14
     hide n15
@@ -283,8 +283,8 @@ label kirsten_1:
 
     camera:  
         perspective True
-        zoom 1.7 pos(1344,726)
-        easein_cubic 0.5 pos (2832, 1298) zoom 4
+        zoom 1.7 pos (-1344, -726)
+        easein_cubic 0.5 pos (-2832, -1298) zoom 4
     hide n01
 
     show n14 proud at sprite_show:
@@ -293,8 +293,8 @@ label kirsten_1:
 
     camera:  
         perspective True
-        pos (2832, 1298) zoom 4
-        easein_cubic 0.5 zoom 1.7 xpos 1344 ypos 726
+        pos (-2832, -1298) zoom 4
+        easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     hide n14
 
     show n01 challenge at sprite_show:
@@ -302,7 +302,7 @@ label kirsten_1:
     d "Kirsten scoffs." 
 
     camera:  
-        easein_cubic 0.5 pos (2832, 1298) zoom 4 
+        easein_cubic 0.5 pos (-2832, -1298) zoom 4 
     hide n01
 
     show n14 at sprite_show:
@@ -310,7 +310,7 @@ label kirsten_1:
     n14 "Let's start with some introductions, you want to go first?"
 
     camera:  
-        easein_cubic 0.5 zoom 1.7 xpos 1344 ypos 726
+        easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     hide n14
 
     show n01 at sprite_show:
@@ -318,7 +318,7 @@ label kirsten_1:
     n01 "Fine. I'm Kirsten. The Ultimate Baker." 
 
     camera:  
-        easein_cubic 0.5 pos (21, 745) zoom 2.14 
+        easein_cubic 0.5 pos (-21, -745) zoom 2.14 
     hide n01
 
     show n02 sewing at sprite_show:
@@ -328,7 +328,7 @@ label kirsten_1:
 
 
     camera:
-        easein_cubic 0.5 zoom 1.7 pos (1344,726)
+        easein_cubic 0.5 zoom 1.7 pos (-1344, -726)
     hide n02
 
     show n03 at sprite_show:
@@ -342,15 +342,15 @@ label kirsten_1:
     d "Everyone turns to look at Ezra. But, she doesn't acknowledge that fact. She just keeps staring at the ground. "
 
     camera:  
-        zoom 1.7 xpos 1344 ypos 726
-        easein_cubic 0.5 pos (2832, 1298) zoom 4
+        zoom 1.7 xpos -1344 ypos -726
+        easein_cubic 0.5 pos (-2832, -1298) zoom 4
 
     show n14 question at sprite_show:
         zoom 0.2 anchor(0.5,1.0) pos(950, 604)
     n14 "I think.. you should probably introduce yourself."
 
     camera:  
-        easein_cubic 0.5 zoom 1.7 xpos 1344 ypos 726
+        easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     hide n14
 
     n04 "..."
@@ -364,7 +364,7 @@ label kirsten_1:
     hide n05
 
     camera:
-        easein_cubic 0.5 pos (1728, 756) zoom 2.5
+        easein_cubic 0.5 pos (-1728, -756) zoom 2.5
     hide n04
 
     show n06 shock at sprite_show:
@@ -375,7 +375,7 @@ label kirsten_1:
 
 
     camera:
-        easein_cubic 0.5 pos (981, 774) zoom 2.4 
+        easein_cubic 0.5 pos (-981, -774) zoom 2.4 
     hide n06
 
     show n07 at sprite_show:
@@ -383,7 +383,7 @@ label kirsten_1:
     n07 "Chloe."
 
     camera:  
-        easein_cubic 0.5 pos (2832, 1298) zoom 4
+        easein_cubic 0.5 pos (-2832, -1298) zoom 4
     hide n07
 
     show n14 question at sprite_show:
@@ -391,7 +391,7 @@ label kirsten_1:
     n14 "And your Ultimate Talent?"
 
     camera:
-        easein_cubic 0.5 pos (981, 774) zoom 2.4 
+        easein_cubic 0.5 pos (-981, -774) zoom 2.4 
     hide n14
 
     show n07 away at sprite_show:
@@ -408,7 +408,7 @@ label kirsten_1:
     d "You get the feeling there's more to her than meets the eye."
 
     camera:
-        easein_cubic 0.5 pos (2475, 765) zoom 2.8 
+        easein_cubic 0.5 pos (-2475, -765) zoom 2.8 
     hide n07
 
     show n08 wave at sprite_show:
@@ -418,7 +418,7 @@ label kirsten_1:
     n "It's the guy Kirsten was talking about. He looks.. nice. "
 
     camera:
-        easein_cubic 0.5 pos (3069, 819) zoom 3.0 
+        easein_cubic 0.5 pos (-3069, -819) zoom 3.0 
     hide n08
 
     show n09 at sprite_show:
@@ -429,7 +429,7 @@ label kirsten_1:
     n "Ultimate shooter..?"
 
     camera:
-        easein_cubic 0.5 pos (630, 666) zoom 2.8
+        easein_cubic 0.5 pos (-630, -666) zoom 2.8
     hide n09 
 
     show n10 omnious at sprite_show:
@@ -446,7 +446,7 @@ label kirsten_1:
     n10 "The name's Ranip. Also known as, Astravore. Ultimate Conspiracy Theorist. But I believe I'm just a speaker of the truth." with flash
 
     camera:
-        easein_cubic 0.5 pos (0, 549) zoom 2.4 
+        easein_cubic 0.5 pos (0, -549) zoom 2.4 
     hide n10
 
     show n11 at sprite_show:
@@ -456,7 +456,7 @@ label kirsten_1:
     n "Oh, I should get to know them better. Maybe they can give me some tips, then I can save up some money without needing to hire an illustrator for my book. "
 
     camera:
-        easein_cubic 0.5 pos (3096, 756) zoom 2.8 
+        easein_cubic 0.5 pos (-3096, -756) zoom 2.8 
     hide n11
 
     show n12 at sprite_show:
@@ -466,7 +466,7 @@ label kirsten_1:
     n "He looks approachable. He doesn't seem like the type to rot in a place like this. "
 
     camera:
-        easein_cubic 0.5 pos (630, 666) zoom 2.8
+        easein_cubic 0.5 pos (-630, -666) zoom 2.8
     hide n12
 
     show n13 at sprite_show:
@@ -476,7 +476,7 @@ label kirsten_1:
     n "Cyborg? I didn't even know those existed in real life. That's pretty cool. I wonder if I can get him to do some kind of brain scan? "
 
     camera:  
-        easein_cubic 0.5 pos (2832, 1298) zoom 4
+        easein_cubic 0.5 pos (-2832, -1298) zoom 4
     hide n13
 
     show n14 proud at sprite_show:
@@ -486,7 +486,7 @@ label kirsten_1:
     n "Out of all of us here, he probably has the best chance at succeeding in life. As the current 'leader', I should get on his good side."
     
     camera:  
-        easein_cubic 0.5 pos (2508, 1298)
+        easein_cubic 0.5 pos (-2508, -1298)
     hide n14
 
     show n15 at sprite_show:
@@ -496,7 +496,7 @@ label kirsten_1:
     n "I guess the pink highlights kind of speak for themselves. "
 
     camera:  
-        easein_cubic 0.5 pos (1995, 1298)
+        easein_cubic 0.5 pos (-1995, -1298)
     hide n15
 
     show n16 at sprite_show:
@@ -512,7 +512,7 @@ label kirsten_1:
 
     scene sean_1 with fade
     camera:
-        pos (-462, -565) zoom 0.5 
+        pos (0, 0) zoom 1.0
     #fade black scene cg kaboom boom boom
 
     n01 "What is that!?"
@@ -566,7 +566,7 @@ label kirsten_1:
 
     scene schoolhall_rubble
     camera:
-        pos (4128, 1793) zoom 4.79 
+        pos (-4128, -1793) zoom 4.79 
 
     show mc at sprite_show:
         pos (0.52, 423) zoom 0.13 
@@ -587,7 +587,7 @@ label kirsten_1:
     mc "For this {color=#bf9000}killing school life{/color}, we will be the people in charge of you."
 
     camera:  
-        easein_cubic 0.5 zoom 1.7 pos (1344,726)
+        easein_cubic 0.5 zoom 1.7 pos (-1344, -726)
 
     show n03 sweat at sprite_show:
         zoom 0.55 anchor(0.5,1.0) xpos 1600 ypos 1080
@@ -595,7 +595,7 @@ label kirsten_1:
     hide n03
 
     camera:  
-        easein_cubic 0.5 pos (4128, 1793) zoom 4.79 
+        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
     mc "You are all placed here in this academy to participate in a killing game. If you take a look around, you might realize that you can't leave. "
     "The only way you can leave is to kill someone and get away with it. You have to stay here until you get away with murder, and everyone else dies or if only 2 people are left."
 
@@ -603,7 +603,7 @@ label kirsten_1:
     d "You glance around, trying to get a read on everyone's expressions. Most of them just look shocked or confused." 
 
     camera:  
-        easein_cubic 0.5 pos (2769, 1577) zoom 4.46 
+        easein_cubic 0.5 pos (-2769, -1577) zoom 4.46 
 
     play sound sfx_loud1
     show n14 blood2 at sprite_show:
@@ -611,7 +611,7 @@ label kirsten_1:
     n14 "This is absurd! There's no way we'd participate in a killing game."with vpunch
 
     camera:
-        easein_cubic 0.5 pos (4128, 1793) zoom 4.79 
+        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
     hide n14 
 
     play sound sfx_loud2
@@ -621,7 +621,7 @@ label kirsten_1:
     mc "You must. Or else, you'll spend your whole lives stuck in this school!"
 
     camera:  
-        easein_cubic 0.5 zoom 1.7 xpos 1344 ypos 726
+        easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
 
     show n01 distress at sprite_show:
         zoom 0.55 anchor(0.5,1.0) xpos 1340 ypos 1080
@@ -631,7 +631,7 @@ label kirsten_1:
     n "Okay.. well.. I just hope I'm not the first victim."
 
     camera:
-        easein_cubic 0.5 pos (4128, 1793) zoom 4.79 
+        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
     hide n01
 
     show mc smart
@@ -640,10 +640,10 @@ label kirsten_1:
     d "You're not really listening.  "
 
     camera:
-        easein_cubic 0.5 pos (2475, 765) zoom 2.8 
+        easein_cubic 0.5 pos (-2475, -765) zoom 2.8 
 
     show n08 think at sprite_show:
-        zoom 0.5 anchor(0.5,1.0) pos (1226, 662)    
+        zoom 0.5 anchor(0.5,1.0) pos (1226, 900)    
     n "Why did Lukas jump to protect me? He doesn't even know who I am-"
 
     show n08 -think
@@ -655,7 +655,7 @@ label kirsten_1:
     n "He's weird. "
 
     camera:
-        easein_cubic 0.5 zoom 1.7 pos (1344,726)
+        easein_cubic 0.5 zoom 1.7 pos (-1344, -726)
 
     show n04 at sprite_show:
         zoom 0.55 anchor(0.5,1.0) xpos 1740 ypos 1080
@@ -663,13 +663,13 @@ label kirsten_1:
     hide n04
 
     camera:
-        easein_cubic 0.5 pos (4128, 1793) zoom 4.79 
+        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
     d "When you look back at Monochang, you find that she's already left. "
 
     d "Now that everything's calmed down, you can feel the weight of the silence in the room. Everyone is looking at the other with either suspicion or fear. "
     
     camera:  
-        easein_cubic 0.5 pos (2508, 1298) zoom 4
+        easein_cubic 0.5 pos (-2508, -1298) zoom 4
 
     show n15 stress at sprite_show:
         zoom 0.19 anchor(0.5,1.0) pos (840, 604)
@@ -681,7 +681,7 @@ label kirsten_1:
     d "It appears they've all already settled into their own groups while you weren't paying attention."
 
     camera:
-        zoom 1.0 pos(0,0)
+        zoom 1.0 pos (0, 0)
 
     call screen hall_interaction()
 
@@ -946,7 +946,7 @@ label kirsten_zach_1:
     hide n11
 
     camera:  
-        easein_cubic 0.5 pos (2769, 1577) zoom 4.46 
+        easein_cubic 0.5 pos (-2769, -1577) zoom 4.46 
 
     show n14 shirt blood2 at sprite_show:
         zoom 0.2 anchor(0.5,1.0) pos(833, 604)    
@@ -955,7 +955,7 @@ label kirsten_zach_1:
     hide n14
 
     camera:
-        easein_cubic 0.5 zoom 1.0 pos(0,0)
+        easein_cubic 0.5 zoom 1.0 pos (0, 0)
     n "She's the most obvious about it at least. "
 
     call screen hall_interaction
@@ -2235,13 +2235,13 @@ label hall_investigation_cont:
 
     camera:
         perspective True
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     show n15 at sprite_show:
         zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
     n15 "Is everyone here?" 
 
     camera:
-        easein_cubic 0.5 pos (1557, 936)      
+        easein_cubic 0.5 pos (-1557, -936)      
     hide n15
 
     show n12 at sprite_show:
@@ -2251,7 +2251,7 @@ label hall_investigation_cont:
     n "There's sixteen of us.. so probably. "
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n12
 
     show n15 at sprite_show:
@@ -2261,7 +2261,7 @@ label hall_investigation_cont:
     n15 "Did any of us find anything interesting?" 
 
     camera:
-        easein_cubic 0.5 pos (54, 477)
+        easein_cubic 0.5 pos (-54, -477)
     hide n15
 
     show n01 cookie at sprite_show:
@@ -2269,7 +2269,7 @@ label hall_investigation_cont:
     n01 "The tuck shop is open." 
 
     camera:
-        easein_cubic 0.5 pos (225, 270)
+        easein_cubic 0.5 pos (-225, -270)
     hide n01
 
     show n08 at sprite_show:
@@ -2277,7 +2277,7 @@ label hall_investigation_cont:
     n08 "Oh, what? The cafeteria is open too." 
 
     camera:
-        easein_cubic 0.5 pos (54, 477)
+        easein_cubic 0.5 pos (-54, -477)
     hide n08
 
     show n01 cookie at sprite_show:
@@ -2285,7 +2285,7 @@ label hall_investigation_cont:
     n01 "Did it also have food?" 
 
     camera:
-        easein_cubic 0.5 pos (225, 270)
+        easein_cubic 0.5 pos (-225, -270)
     hide n01
 
     show n08 at sprite_show:
@@ -2293,7 +2293,7 @@ label hall_investigation_cont:
     n08 "Yeah. A lot." 
 
     camera:
-        easein_cubic 0.5 pos (54, 477)
+        easein_cubic 0.5 pos (-54, -477)
     hide n08
 
     show n01 at sprite_show:
@@ -2301,7 +2301,7 @@ label hall_investigation_cont:
     n01 "Okay, good. I don't think the tuck shop has enough." 
 
     camera:
-        easein_cubic 0.5 pos (1827, 342)
+        easein_cubic 0.5 pos (-1827, -342)
     hide n01
 
     show n06 at sprite_show:
@@ -2309,7 +2309,7 @@ label hall_investigation_cont:
     n06 "The sick room's on the ground floor." 
 
     camera:
-        easein_cubic 0.5 pos (639, 981)
+        easein_cubic 0.5 pos (-639, -981)
     hide n06
 
     show n02 sewing at sprite_show:
@@ -2317,7 +2317,7 @@ label hall_investigation_cont:
     n02 "I found the dorms. They're on the second floor." 
 
     camera:
-        easein_cubic 0.5 pos(0,0) zoom 1
+        easein_cubic 0.5 pos (0, 0) zoom 1
     hide n02
 
     n "... Should I tell everyone about the truth of Sean's death? "
@@ -2343,7 +2343,7 @@ label hall_investigation_cont:
             d "You can feel that bear's eyes on you. Somewhere you can't see, she's watching you. "
             camera:
                 perspective True
-                easein_cubic 0.5 pos (873, 198) zoom 1.96 
+                easein_cubic 0.5 pos (-873, -198) zoom 1.96 
             show n15 stress at sprite_show:
                 zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
             n15 "But Monochang said there can only be two survivors at most." 
@@ -2353,7 +2353,7 @@ label hall_investigation_cont:
             d "The mood has shifted. It's quieter now as everyone comes to terms with the gravity of the situation floating over their heads. "
             
             camera:
-                easein_cubic 0.5 pos (1098, 198)
+                easein_cubic 0.5 pos (-1098, -198)
             hide n15
             
             show n14 shirt at sprite_show:
@@ -2365,7 +2365,7 @@ label hall_investigation_cont:
         "No":
             camera:
                 perspective True
-                easein_cubic 0.5 pos (873, 198) zoom 1.96 
+                easein_cubic 0.5 pos (-873, -198) zoom 1.96 
             show n15 at sprite_show:
                 zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
             n15 "Lythan? You look like you have something on your mind." 
@@ -2392,7 +2392,7 @@ label hall_investigation_cont:
 
                     d "You can feel that bear's eyes on you. Somewhere you can't see, she's watching you. "
                     camera:
-                        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+                        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
                     show n15 stress at sprite_show:
                         zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
                     n15 "But Monochang said there can only be two survivors at most." 
@@ -2402,7 +2402,7 @@ label hall_investigation_cont:
                     d "The mood has shifted. It's quieter now as everyone comes to terms with the gravity of the situation floating over their heads. "
                     
                     camera:
-                        easein_cubic 0.5 pos (1098, 198)
+                        easein_cubic 0.5 pos (-1098, -198)
                     hide n15
                     
                     show n14 shirt at sprite_show:
@@ -2422,7 +2422,7 @@ label hall_investigation_cont:
                     n05 "It's fine." 
 
                     camera:
-                        pos (1773, 882)
+                        pos (-1773, -882)
                     hide n15
 
                     show n03 pity at sprite_show:
@@ -2439,7 +2439,7 @@ label hall_investigation_cont:
 label playground_pre():
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n14
 
     show n15 stress at sprite_show:
@@ -2450,7 +2450,7 @@ label playground_pre():
 
     n "It can't be that easy.. "
     camera:
-        easein_cubic 0.5 pos (1098, 198)
+        easein_cubic 0.5 pos (-1098, -198)
     hide n15
                     
     show n14 shirt at sprite_show:
@@ -2460,7 +2460,7 @@ label playground_pre():
     n05 "We should probably split up. We can check different places and save time." 
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n14
 
     show n15 stress at sprite_show:
@@ -2470,7 +2470,7 @@ label playground_pre():
     d "It's silent for a moment. "
         
     camera:
-        easein_cubic 0.5 pos (1809, 864)
+        easein_cubic 0.5 pos (-1809, -864)
     hide n15
 
     show n03 at sprite_show:
@@ -2478,7 +2478,7 @@ label playground_pre():
     n03 "I'll check the windows with Drix." 
 
     camera:
-        easein_cubic 0.5 pos (1557, 936)      
+        easein_cubic 0.5 pos (-1557, -936)      
     hide n03
 
     show n12 pensive at sprite_show:
@@ -2486,7 +2486,7 @@ label playground_pre():
     n12 "What? Me? Ay, who- who said that-" 
 
     camera:
-        easein_cubic 0.5 pos (1809, 864)
+        easein_cubic 0.5 pos (-1809, -864)
     hide n12
 
     show n03 judge at sprite_show:
@@ -2496,7 +2496,7 @@ label playground_pre():
     d "Drix sighs, but he doesn't actually look that reluctant to check the windows. "
 
     camera:
-        easein_cubic 0.5 pos (225, 270)
+        easein_cubic 0.5 pos (-225, -270)
     hide n03
 
     show n08 suggest at sprite_show:
@@ -2504,7 +2504,7 @@ label playground_pre():
     n08 "The rest of us can try to look for other people. We went to the cafeteria today, and it seemed oddly empty." 
     
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n08
 
     show n15 at sprite_show:
@@ -2516,7 +2516,7 @@ label playground_pre():
     n15 "Good idea. We don't have to be close, just stay within our line of sight." 
     
     camera:
-        easein_cubic 0.5 pos(0,0) zoom 1
+        easein_cubic 0.5 pos (0, 0) zoom 1
     hide n15
     d "With that, everyone dispersed into their own groups. You try not to wander alone, and find yourself following... "
 
@@ -2744,14 +2744,14 @@ label playground_cont():
 
     camera:
         perspective True
-        easein_cubic 0.5 pos (1809, 864) zoom 1.96
+        easein_cubic 0.5 pos (-1809, -864) zoom 1.96
 
     show n03 at sprite_show:
         zoom 0.5 xanchor 0.5 yanchor 0 pos(1615,485)
     n03 "That took a while." 
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n03
 
     show n15 stress at sprite_show:
@@ -2759,7 +2759,7 @@ label playground_cont():
     n15 "Yeah, because we're not sure what we found down there." 
 
     camera:
-        easein_cubic 0.5 pos (1557, 936)      
+        easein_cubic 0.5 pos (-1557, -936)      
     hide n15
 
     show n12 question at sprite_show:
@@ -2767,7 +2767,7 @@ label playground_cont():
     n12 "What do you mean?" 
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n12
 
     show n15 stress at sprite_show:
@@ -2777,7 +2777,7 @@ label playground_cont():
     n "He's obviously trying to downplay the situation. I'm not exactly sure what we saw down there either, but it doesn't look harmful yet. "
 
     camera:
-        easein_cubic 0.5 pos (1557, 936)      
+        easein_cubic 0.5 pos (-1557, -936)      
     hide n15
 
     show n12 question at sprite_show:
@@ -2785,7 +2785,7 @@ label playground_cont():
     n12 "What?" 
 
     camera:
-        easein_cubic 0.5 pos (1809, 864)
+        easein_cubic 0.5 pos (-1809, -864)
     hide n12
 
     show n03 sweat at sprite_show:
@@ -2793,7 +2793,7 @@ label playground_cont():
     n03 "What do you mean blocked off? Like- were trapped in some kind of box?" 
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n03
 
     show n15 at sprite_show:
@@ -2801,7 +2801,7 @@ label playground_cont():
     n15 "I think so. Are the windows unlocked at least?" 
 
     camera:
-        easein_cubic 0.5 pos (1809, 864)
+        easein_cubic 0.5 pos (-1809, -864)
     hide n15
 
     show n03 sweat at sprite_show:
@@ -2811,7 +2811,7 @@ label playground_cont():
     n03 "We tried to break the locks, and threw desks at the windows, but nothing worked." 
 
     camera:
-        easein_cubic 0.5 pos (225, 270)
+        easein_cubic 0.5 pos (-225, -270)
     hide n03
 
     show n08 think at sprite_show:
@@ -2819,7 +2819,7 @@ label playground_cont():
     n08 "It doesn't look like there's any other staff at school besides Monochang. Max and I looked around a little, we think we're the only ones in here." 
 
     camera:
-        easein_cubic 0.5 pos (207, 864)
+        easein_cubic 0.5 pos (-207, -864)
     hide n08
 
     show n10 at sprite_show:
@@ -2831,7 +2831,7 @@ label playground_cont():
     n10 "What? Someone had to test it." 
 
     camera:
-        easein_cubic 0.5 pos (873, 198) zoom 1.96 
+        easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     hide n10
 
     show n15 at sprite_show:
@@ -2841,7 +2841,7 @@ label playground_cont():
     n "The morale is low, but I'm definitely feeling it too. It doesn't feel like there's anything we can do. "
 
     camera:
-        easein_cubic 0.3 pos (54, 477)
+        easein_cubic 0.3 pos (-54, -477)
     hide n15
 
     show n01 distress at sprite_show:
@@ -2849,7 +2849,7 @@ label playground_cont():
     n01 "Should we just try to.. sleep it off? Maybe this is all just a bad dream." 
 
     camera:
-        easein_cubic 0.5 pos (207, 864)
+        easein_cubic 0.5 pos (-207, -864)
     hide n01
 
     show n10 at sprite_show:
@@ -2857,7 +2857,7 @@ label playground_cont():
     n10 "But it obviously isn't a dream." 
 
     camera:
-        easein_cubic 0.3 pos (54, 477)
+        easein_cubic 0.3 pos (-54, -477)
     hide n10
 
     show n01 distress at sprite_show:
@@ -2867,7 +2867,7 @@ label playground_cont():
     n05 "I don't think we should give up so fast." 
 
     camera:
-        easein_cubic 0.3 pos (1098, 198)
+        easein_cubic 0.3 pos (-1098, -198)
     hide n01
 
     play sound sfx_point
@@ -2877,7 +2877,7 @@ label playground_cont():
 
     if pain == False:
         camera:
-            easein_cubic 0.5 pos (0, 666)
+            easein_cubic 0.5 pos (0, -666)
         hide n14
 
         show n11 at sprite_show:
@@ -2886,7 +2886,7 @@ label playground_cont():
         n11 "I didn't see Sean die either."
 
         camera:
-            easein_cubic 0.3 pos (1098, 198)
+            easein_cubic 0.3 pos (-1098, -198)
         hide n11
 
         show n14 shirt at sprite_show:
@@ -2894,7 +2894,7 @@ label playground_cont():
         n14 "Shut up."
 
         camera:
-            easein_cubic 0.5 pos (0, 666)
+            easein_cubic 0.5 pos (0, -666)
         hide n14
         
         show n11 tilt at sprite_show:
@@ -2907,7 +2907,7 @@ label playground_cont():
     n05 "I don't understand what that has to do with-" 
 
     camera:
-        easein_cubic 0.3 pos (1098, 198)
+        easein_cubic 0.3 pos (-1098, -198)
     hide n11
 
     show n14 shirt crash at jumpy:
@@ -2918,7 +2918,7 @@ label playground_cont():
     n14 "How are any of us supposed to stay positive or- or motivated or whatever it is!" 
     
     camera:
-        easein_cubic 0.3 pos (1809, 864)
+        easein_cubic 0.3 pos (-1809, -864)
     hide n14
 
     show n03 sweat at sprite_show:
@@ -2926,7 +2926,7 @@ label playground_cont():
     n03 "Hey! You don't have to blame Lythan for that. If anything, blame Lukas for shielding him." 
     
     camera:
-        easein_cubic 0.3 pos (225, 270)
+        easein_cubic 0.3 pos (-225, -270)
     hide n03
 
     play sound sfx_loud2
@@ -2935,7 +2935,7 @@ label playground_cont():
     n08 "Wait- what did I do?" 
 
     camera:
-        easein_cubic 0.3 pos (423, 198)
+        easein_cubic 0.3 pos (-423, -198)
     hide n08
 
     show n09:
@@ -2943,7 +2943,7 @@ label playground_cont():
     n09 "Why are you blaming Lukas? Are you stupid? He didn't do anything wrong." 
 
     camera:
-        easein_cubic 0.3 pos (54, 477)
+        easein_cubic 0.3 pos (-54, -477)
     hide n09
 
     show n01 challenge at sprite_show:
@@ -2951,7 +2951,7 @@ label playground_cont():
     n01 "Lythan didn't do anything wrong either." 
 
     camera:
-        easein_cubic 0.3 pos (423, 198)
+        easein_cubic 0.3 pos (-423, -198)
     hide n01
 
     show n09:
@@ -2963,14 +2963,14 @@ label playground_cont():
 
     n "They don't have to defend me. I definitely did get lucky not having to see it. "
     camera:
-        easein_cubic 0.5 pos (639, 981)
+        easein_cubic 0.5 pos (-639, -981)
 
     show n02 inform at sprite_show:
         zoom 0.5 xanchor 0.5 yanchor 0 pos(818,520)
     n02 "This isn't very friendship is magic." 
 
     camera:
-        easein_cubic 0.5 pos (207, 864)
+        easein_cubic 0.5 pos (-207, -864)
     hide n02
 
     show n10 at sprite_show:
@@ -2980,7 +2980,7 @@ label playground_cont():
     hide n10
 
     camera:
-        easein_cubic 0.5 pos(0,0) zoom 1
+        easein_cubic 0.5 pos (0, 0) zoom 1
         
     play sound dingdongbingbong
     d "Before anyone else can get another word in, the sound of a bell ringing fills the school. "
