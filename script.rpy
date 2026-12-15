@@ -247,7 +247,7 @@ label kirsten_1:
     play sound sfx_loud1
     camera:  
         zoom 1.7 xpos -1344 ypos -726
-        easein_cubic 0.5 pos (-2508, -1298) zoom 4
+        easein_cubic 0.5 pos (-947, -471) zoom 2.2
     
     show n15 yell at sprite_show:
         zoom 0.19 anchor(0.5,1.0) xpos 840 ypos 604
@@ -267,7 +267,7 @@ label kirsten_1:
     n14 "Okay. I know we're all confused, and don't really know what's going on. But we need to set things straight, alright?" 
 
     camera:  
-        pos (-2508, -1298) zoom 4
+        pos (-947, -471) zoom 2.2
         easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     
     hide n14
@@ -280,7 +280,7 @@ label kirsten_1:
 
     camera:  
         zoom 1.7 pos (-1344, -726)
-        easein_cubic 0.5 pos (-2832, -1298) zoom 4
+        easein_cubic 0.5 pos (-1126, -471) zoom 2.2
     hide n01
 
     show n14 proud at sprite_show:
@@ -288,7 +288,7 @@ label kirsten_1:
     n14 "Param. The Ultimate Entrepreneur." 
 
     camera:  
-        pos (-2832, -1298) zoom 4
+        pos (-1126, -471) zoom 2.2
         easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     hide n14
 
@@ -297,7 +297,7 @@ label kirsten_1:
     d "Kirsten scoffs." 
 
     camera:  
-        easein_cubic 0.5 pos (-2832, -1298) zoom 4 
+        easein_cubic 0.5 pos (-1126, -471) zoom 2.2 
     hide n01
 
     show n14 at sprite_show:
@@ -338,7 +338,7 @@ label kirsten_1:
 
     camera:  
         zoom 1.7 xpos -1344 ypos -726
-        easein_cubic 0.5 pos (-2832, -1298) zoom 4
+        easein_cubic 0.5 pos (-1126, -471) zoom 2.2
 
     show n14 question at sprite_show:
         zoom 0.2 anchor(0.5,1.0) pos(950, 604)
@@ -359,7 +359,7 @@ label kirsten_1:
     hide n05
 
     camera:
-        easein_cubic 0.5 pos (-1728, -756) zoom 2.5
+        easein_cubic 0.5 pos (-1405, -600) zoom 2.2
     hide n04
 
     show n06 shock at sprite_show:
@@ -370,7 +370,7 @@ label kirsten_1:
 
 
     camera:
-        easein_cubic 0.5 pos (-981, -774) zoom 2.4 
+        easein_cubic 0.5 pos (-819, -664) zoom 2.2 
     hide n06
 
     show n07 at sprite_show:
@@ -378,7 +378,7 @@ label kirsten_1:
     n07 "Chloe."
 
     camera:  
-        easein_cubic 0.5 pos (-2832, -1298) zoom 4
+        easein_cubic 0.5 pos (-1126, -471) zoom 2.2
     hide n07
 
     show n14 question at sprite_show:
@@ -386,7 +386,7 @@ label kirsten_1:
     n14 "And your Ultimate Talent?"
 
     camera:
-        easein_cubic 0.5 pos (-981, -774) zoom 2.4 
+        easein_cubic 0.5 pos (-819, -664) zoom 2.2 
     hide n14
 
     show n07 away at sprite_show:
@@ -403,7 +403,7 @@ label kirsten_1:
     d "You get the feeling there's more to her than meets the eye."
 
     camera:
-        easein_cubic 0.5 pos (-2475, -765) zoom 2.8 
+        easein_cubic 0.5 pos (-1739, -485) zoom 2.2 
     hide n07
 
     show n08 wave at sprite_show:
@@ -413,7 +413,7 @@ label kirsten_1:
     n "It's the guy Kirsten was talking about. He looks.. nice. "
 
     camera:
-        easein_cubic 0.5 pos (-3069, -819) zoom 3.0 
+        easein_cubic 0.5 pos (-1995, -457) zoom 2.2 
     hide n08
 
     show n09 at sprite_show:
@@ -424,7 +424,7 @@ label kirsten_1:
     n "Ultimate shooter..?"
 
     camera:
-        easein_cubic 0.5 pos (-630, -666) zoom 2.8
+        easein_cubic 0.5 pos (-289, -408) zoom 2.2
     hide n09 
 
     show n10 omnious at sprite_show:
@@ -441,7 +441,7 @@ label kirsten_1:
     n10 "The name's Ranip. Also known as, Astravore. Ultimate Conspiracy Theorist. But I believe I'm just a speaker of the truth." with flash
 
     camera:
-        easein_cubic 0.5 pos (0, -549) zoom 2.4 
+        easein_cubic 0.5 pos (0, -458) zoom 2.2 
     hide n10
 
     show n11 at sprite_show:
@@ -451,7 +451,7 @@ label kirsten_1:
     n "Oh, I should get to know them better. Maybe they can give me some tips, then I can save up some money without needing to hire an illustrator for my book. "
 
     camera:
-        easein_cubic 0.5 pos (-3096, -756) zoom 2.8 
+        easein_cubic 0.5 pos (-2227, -478) zoom 2.2 
     hide n11
 
     show n12 at sprite_show:
@@ -461,7 +461,7 @@ label kirsten_1:
     n "He looks approachable. He doesn't seem like the type to rot in a place like this. "
 
     camera:
-        easein_cubic 0.5 pos (-630, -666) zoom 2.8
+        easein_cubic 0.5 pos (-289, -408) zoom 2.2
     hide n12
 
     show n13 at sprite_show:
@@ -471,7 +471,7 @@ label kirsten_1:
     n "Cyborg? I didn't even know those existed in real life. That's pretty cool. I wonder if I can get him to do some kind of brain scan? "
 
     camera:  
-        easein_cubic 0.5 pos (-2832, -1298) zoom 4
+        easein_cubic 0.5 pos (-1126, -471) zoom 2.2
     hide n13
 
     show n14 proud at sprite_show:
@@ -481,7 +481,7 @@ label kirsten_1:
     n "Out of all of us here, he probably has the best chance at succeeding in life. As the current 'leader', I should get on his good side."
     
     camera:  
-        easein_cubic 0.5 pos (-2508, -1298)
+        easein_cubic 0.5 pos (-947, -471)
     hide n14
 
     show n15 at sprite_show:
@@ -491,7 +491,7 @@ label kirsten_1:
     n "I guess the pink highlights kind of speak for themselves. "
 
     camera:  
-        easein_cubic 0.5 pos (-1995, -1298)
+        easein_cubic 0.5 pos (-665, -471)
     hide n15
 
     show n16 at sprite_show:
@@ -505,9 +505,9 @@ label kirsten_1:
     "Before Sean can finish speaking, the floor underneath the students begins to shake. "
     play sound crumble
 
-    scene sean_1 with fade
     camera:
         pos (0, 0) zoom 1.0
+    scene sean_1 with fade
     #fade black scene cg kaboom boom boom
 
     n01 "What is that!?"
@@ -551,7 +551,7 @@ label kirsten_1:
 
     d "Param and Shubhum are splattered with blood. Both of them are frozen in place, staring at where Sean was standing just seconds ago. "
 
-    show mc og:
+    show mc:
         xanchor(0.5) yanchor(1.0) ypos -1.0 xpos 0.5
         linear 0.5 ypos 0.25
 
@@ -561,15 +561,18 @@ label kirsten_1:
 
     scene schoolhall_rubble
     camera:
-        pos (-4128, -1793) zoom 4.79 
+        pos (-1377, -780) zoom 2.2 
 
     show mc at sprite_show:
-        pos (0.52, 423) zoom 0.13 
+        pos (0.52, 600) zoom 0.13 
     mc "Good morning, students! I am Monochang, your teacher for this school semester!"
 
     mc "Oh. It appears we've already lost a student. That can't be right."
 
     "There's a puff of smoke, and another teddy bear slowly emerges, standing beside Monochang. He has a strangely realistic face with black and white coloring pasted on. "
+
+    show ms at sprite_show:
+        pos (0.58, 612) zoom 0.12
 
     "... Wait isn't that-"
 
@@ -590,7 +593,7 @@ label kirsten_1:
     hide n03
 
     camera:  
-        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
+        easein_cubic 0.5 pos (-1377, -780) zoom 2.2 
     mc "You are all placed here in this academy to participate in a killing game. If you take a look around, you might realize that you can't leave. "
     "The only way you can leave is to kill someone and get away with it. You have to stay here until you get away with murder, and everyone else dies or if only 2 people are left."
 
@@ -598,7 +601,7 @@ label kirsten_1:
     d "You glance around, trying to get a read on everyone's expressions. Most of them just look shocked or confused." 
 
     camera:  
-        easein_cubic 0.5 pos (-2769, -1577) zoom 4.46 
+        easein_cubic 0.5 pos (-879, -504) zoom 2.2 
 
     play sound sfx_loud1
     show n14 blood2 at sprite_show:
@@ -606,12 +609,12 @@ label kirsten_1:
     n14 "This is absurd! There's no way we'd participate in a killing game."with vpunch
 
     camera:
-        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
+        easein_cubic 0.5 pos (-1377, -780) zoom 2.2 
     hide n14 
 
     play sound sfx_loud2
     show mc angry with vpunch:
-        pos (0.52, 423) zoom 0.13 
+        pos (0.52, 600) zoom 0.13 
 
     mc "You must. Or else, you'll spend your whole lives stuck in this school!"
 
@@ -626,16 +629,17 @@ label kirsten_1:
     n "Okay.. well.. I just hope I'm not the first victim."
 
     camera:
-        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
+        easein_cubic 0.5 pos (-1377, -780) zoom 2.2 
     hide n01
 
     show mc smart
     d "Monochang drones on about some school regulations, e-handbook, and student ID cards."
     hide mc with Dissolve(0.5)
+    hide ms with Dissolve(0.5)
     d "You're not really listening.  "
 
     camera:
-        easein_cubic 0.5 pos (-2475, -765) zoom 2.8 
+        easein_cubic 0.5 pos (-1739, -485) zoom 2.2 
 
     show n08 think at sprite_show:
         zoom 0.5 anchor(0.5,1.0) pos (1226, 900)    
@@ -658,13 +662,13 @@ label kirsten_1:
     hide n04
 
     camera:
-        easein_cubic 0.5 pos (-4128, -1793) zoom 4.79 
+        easein_cubic 0.5 pos (-1377, -780) zoom 2.2 
     d "When you look back at Monochang, you find that she's already left. "
 
     d "Now that everything's calmed down, you can feel the weight of the silence in the room. Everyone is looking at the other with either suspicion or fear. "
     
     camera:  
-        easein_cubic 0.5 pos (-2508, -1298) zoom 4
+        easein_cubic 0.5 pos (-947, -471) zoom 2.2
 
     show n15 stress at sprite_show:
         zoom 0.19 anchor(0.5,1.0) pos (840, 604)
@@ -745,7 +749,7 @@ label yuri_chloe_1:
     show n06 scream
     n06 "Oh shit! Are you okay??"
 
-    play sound fall
+    play sound stumble
     show n07 puke:
         linear 0.1 yoffset 1000
     with vpunch
@@ -941,7 +945,7 @@ label kirsten_zach_1:
     hide n11
 
     camera:  
-        easein_cubic 0.5 pos (-2769, -1577) zoom 4.46 
+        easein_cubic 0.5 pos (-879, -504) zoom 2.2 
 
     show n14 shirt blood2 at sprite_show:
         zoom 0.2 anchor(0.5,1.0) pos(833, 604)    

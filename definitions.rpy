@@ -112,11 +112,11 @@ image chemlab_cupboard = "images/chemlab_cupboard.png"
 image chemlab_cupboard_hover = "images/chemlab_cupboard_hover.png"
 image chemlab_table_hover = "images/chemlab_table_hover.png"
 
-## Story CGs that reuse existing hall art.
+## Story CGs for Sean's death sequence.
 
-image sean_1 = "images/schoolhall.png"
-image sean_2 = "images/schoolhall.png"
-image sean_3 = "images/schoolhall_rubble.png"
+image sean_1 = "images/sean_1.png"
+image sean_2 = "images/sean_2.png"
+image sean_3 = "images/sean_3.png"
 
 ## Props/CGs that reuse existing art, or stay empty until their art lands.
 
@@ -262,20 +262,17 @@ image n16 eyes = "images/16/16_eyes.png"
 image n16 full = "images/16/16_full.png"
 
 
-## Sprites without any art yet.
-##
-## There is no Sean or Monochang sprite in the repo. Use an empty image so
-## their scenes read as voice-over instead of showing a loud dev placeholder.
-## Swap these for real art when it lands.
+## Sean and Monochang sprites (artist uploads).
 
-image n17 = Null()
+image n17 = "images/n17.png"
 
-image mc = Null()
-image mc og = Null()
-image mc angry = Null()
-image mc proud = Null()
-image mc smart = Null()
-image mc up = Null()
+image mc = "images/mc/mc_default.png"
+image mc angry = "images/mc/mc_angry.png"
+image mc proud = "images/mc/mc_proud.png"
+image mc smart = "images/mc/mc_smart.png"
+image mc up = "images/mc/mc_up.png"
+
+image ms = "images/mc/mc_og.png"
 
 
 ## Transforms.

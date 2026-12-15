@@ -29,7 +29,7 @@ define hb_sections = [
 default hb_section = "students"
 default hb_student_index = 0
 default hb_evidence_index = 0
-default hb_floor_index = 0
+default hb_floor_index = 2
 
 
 init python:

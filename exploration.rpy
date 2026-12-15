@@ -17,8 +17,8 @@ style explore_panel is frame:
     padding (34, 28)
 
 style explore_title is gui_text:
-    font gui.name_text_font
-    size 34
+    font "fonts/elegant_typewriter/ELEGANT TYPEWRITER Bold.ttf"
+    size 32
     color "#bf9000"
 
 style explore_choice is button:

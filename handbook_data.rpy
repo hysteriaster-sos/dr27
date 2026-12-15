@@ -27,6 +27,9 @@ define hb_p_shubhum = Transform("images/13/13_default.png", zoom=0.62, yalign=1.
 define hb_p_param = Transform("images/14/14_default.png", zoom=0.62, yalign=1.0)
 define hb_p_ben = Transform("images/15/15_default.png", zoom=0.62, yalign=1.0)
 define hb_p_diyon = Transform("images/16/16_default.png", zoom=0.62, yalign=1.0)
+define hb_p_sean = Transform("images/n17.png", zoom=0.62, yalign=1.0)
+define hb_p_monosean = Transform("images/mc/mc_og.png", zoom=0.62, yalign=1.0)
+define hb_p_monochang = Transform("images/mc/mc_default.png", zoom=0.62, yalign=1.0)
 
 
 define hb_students = [
@@ -231,7 +234,7 @@ define hb_students = [
         "talent": "Ultimate ???",
         "birthday": "Not on file",
         "status": "Deceased",
-        "portrait": None,
+        "portrait": hb_p_sean,
         "paragraphs": [
             "He introduced himself, but the ceiling of the hall came down before he could finish saying his talent.",
         ],
@@ -243,7 +246,7 @@ define hb_students = [
         "talent": "Bear",
         "birthday": "Not on file",
         "status": "Alive",
-        "portrait": None,
+        "portrait": hb_p_monosean,
         "paragraphs": [
             "Once just a student named \"Sean\". He doesn't seem to be willing to talk to anyone, whether that's because of his new appearance or not is unclear.",
         ],
@@ -255,7 +258,7 @@ define hb_students = [
         "talent": "Bear",
         "birthday": "Not on file",
         "status": "Alive",
-        "portrait": None,
+        "portrait": hb_p_monochang,
         "paragraphs": [
             "It's unclear what her motives are. She seems to only care about entertainment, but also likes to control our actions, and carry out disciplinary acts.",
         ],
@@ -387,7 +390,7 @@ define hb_floors = [
     },
     {
         "label": "Floor 5",
-        "plan": Transform("images/p_f5_floorplan.png", zoom=0.34),
+        "plan": Transform("images/p_f5_floorplan.png", zoom=0.52),
         "caption": "Room notes have not been logged yet.",
         "rooms": [
             {"name": "Library", "note": ""},
@@ -402,7 +405,7 @@ define hb_floors = [
     },
     {
         "label": "Floor 4",
-        "plan": Transform("images/p_f4_floorplan.png", zoom=0.34),
+        "plan": Transform("images/p_f4_floorplan.png", zoom=0.52),
         "caption": "Room notes have not been logged yet.",
         "rooms": [
             {"name": "Chapel", "note": ""},
