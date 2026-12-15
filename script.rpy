@@ -220,7 +220,6 @@ label kirsten_1:
     scene schoolhall with fade
 
     camera:
-        perspective True 
         zoom 1.7 xpos -1344 ypos -726
     show n01 smile at sprite_show:
         zoom 0.55 anchor(0.5,1.0) xpos 1150 ypos 1080
@@ -247,7 +246,6 @@ label kirsten_1:
     n15 "SILENCE!!" with ComposeTransition(vpunch,after=flash)
     play sound sfx_loud1
     camera:  
-        perspective True
         zoom 1.7 xpos -1344 ypos -726
         easein_cubic 0.5 pos (-2508, -1298) zoom 4
     
@@ -269,7 +267,6 @@ label kirsten_1:
     n14 "Okay. I know we're all confused, and don't really know what's going on. But we need to set things straight, alright?" 
 
     camera:  
-        perspective True
         pos (-2508, -1298) zoom 4
         easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     
@@ -282,7 +279,6 @@ label kirsten_1:
     n01 "And.. who are you?" 
 
     camera:  
-        perspective True
         zoom 1.7 pos (-1344, -726)
         easein_cubic 0.5 pos (-2832, -1298) zoom 4
     hide n01
@@ -292,7 +288,6 @@ label kirsten_1:
     n14 "Param. The Ultimate Entrepreneur." 
 
     camera:  
-        perspective True
         pos (-2832, -1298) zoom 4
         easein_cubic 0.5 zoom 1.7 xpos -1344 ypos -726
     hide n14
@@ -2234,7 +2229,6 @@ label hall_investigation_cont:
     d "The rest of the students seem to have already gathered. You're not sure how Ben informed everyone so quickly. "
 
     camera:
-        perspective True
         easein_cubic 0.5 pos (-873, -198) zoom 1.96 
     show n15 at sprite_show:
         zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
@@ -2342,7 +2336,6 @@ label hall_investigation_cont:
 
             d "You can feel that bear's eyes on you. Somewhere you can't see, she's watching you. "
             camera:
-                perspective True
                 easein_cubic 0.5 pos (-873, -198) zoom 1.96 
             show n15 stress at sprite_show:
                 zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
@@ -2364,7 +2357,6 @@ label hall_investigation_cont:
 
         "No":
             camera:
-                perspective True
                 easein_cubic 0.5 pos (-873, -198) zoom 1.96 
             show n15 at sprite_show:
                 zoom 0.47 xanchor 0.5 yanchor 0 pos(938,115)
@@ -2743,7 +2735,6 @@ label playground_cont():
     d "The last people to arrive are Ben and Param's group. "
 
     camera:
-        perspective True
         easein_cubic 0.5 pos (-1809, -864) zoom 1.96
 
     show n03 at sprite_show:
