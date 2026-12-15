@@ -250,9 +250,9 @@ label kirsten_1:
         easein_cubic 0.5 pos (-947, -471) zoom 2.2
     
     show n15 yell at sprite_show:
-        zoom 0.19 anchor(0.5,1.0) xpos 840 ypos 604
+        zoom 0.382 anchor(0.5,1.0) pos(685, 665)
     show n14 proud at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(1049, 690)
 
     hide n03
     hide n01
@@ -284,7 +284,7 @@ label kirsten_1:
     hide n01
 
     show n14 proud at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(950, 690)
     n14 "Param. The Ultimate Entrepreneur." 
 
     camera:  
@@ -301,7 +301,7 @@ label kirsten_1:
     hide n01
 
     show n14 at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(939, 689)
     n14 "Let's start with some introductions, you want to go first?"
 
     camera:  
@@ -317,7 +317,7 @@ label kirsten_1:
     hide n01
 
     show n02 sewing at sprite_show:
-        zoom 0.5 anchor(0.5,1.0) pos (411, 900)
+        zoom 0.393 anchor(0.5,1.0) pos(410, 805)
     n02 "Aster. Ultimate Designer." 
     n "Designer- Wait. Is he sewing? Where did he even get that?"
 
@@ -341,7 +341,7 @@ label kirsten_1:
         easein_cubic 0.5 pos (-1126, -471) zoom 2.2
 
     show n14 question at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(939, 689)
     n14 "I think.. you should probably introduce yourself."
 
     camera:  
@@ -354,16 +354,15 @@ label kirsten_1:
 
     show n05 nerv onlayer foreground at player
     n05 "Hi, I'm Lythan. The Ultimate Author, and this is Ezra. She's my friend."
-    show n05
     d "Some people already seem wary of you. But no one says anything."
-    hide n05
+    hide n05 onlayer foreground
 
     camera:
         easein_cubic 0.5 pos (-1405, -600) zoom 2.2
     hide n04
 
     show n06 shock at sprite_show:
-        zoom 0.35 anchor(0.5,1.0) pos(1099, 742)
+        zoom 0.382 anchor(0.5,1.0) pos(1101, 729)
     n06 "Huh? Oh. I'm Yuri. Ultimate Pilot."
     show n06 observe
     n "He looks like he has a lot on his mind at the moment. I can't blame him. This is a weird situation. "
@@ -374,7 +373,7 @@ label kirsten_1:
     hide n06
 
     show n07 at sprite_show:
-        zoom 0.4 anchor(0.5,1.0) pos (795, 776)
+        zoom 0.382 anchor(0.5,1.0) pos(795, 739)
     n07 "Chloe."
 
     camera:  
@@ -382,7 +381,7 @@ label kirsten_1:
     hide n07
 
     show n14 question at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(939, 689)
     n14 "And your Ultimate Talent?"
 
     camera:
@@ -390,7 +389,7 @@ label kirsten_1:
     hide n14
 
     show n07 away at sprite_show:
-        zoom 0.4 anchor(0.5,1.0) pos (795, 776)
+        zoom 0.382 anchor(0.5,1.0) pos(795, 739)
     n07 "It's..."
 
     d "She trails off for a second. "
@@ -407,7 +406,7 @@ label kirsten_1:
     hide n07
 
     show n08 wave at sprite_show:
-        zoom 0.3 anchor(0.5,1.0) pos (1226, 662)
+        zoom 0.382 anchor(0.5,1.0) pos(1227, 699)
     n08 "Hi guys. I'm Lukas. Ultimate Nurse."
 
     n "It's the guy Kirsten was talking about. He looks.. nice. "
@@ -417,7 +416,7 @@ label kirsten_1:
     hide n08
 
     show n09 at sprite_show:
-        zoom 0.28 anchor(0.5,1.0) pos (1350, 637)
+        zoom 0.382 anchor(0.5,1.0) pos(1350, 677)
     n09 "Uh, my name is......{w} Max, and....{w} I'm the.......{w} Ultimate Shooter." 
 
     play sound sfx_point
@@ -428,13 +427,13 @@ label kirsten_1:
     hide n09 
 
     show n10 omnious at sprite_show:
-        zoom 0.3 anchor(0.5,1.0) pos (580, 624)
+        zoom 0.382 anchor(0.5,1.0) pos(580, 650)
     n10 "Heh. Have you ever made a deal with the devil? I bet you haven't."
 
     play sound sfx_dull
     show n05 pensive onlayer foreground at player
     n "..."
-    hide n05
+    hide n05 onlayer foreground
 
     play sound sfx_point
     show n10 chunni
@@ -445,7 +444,7 @@ label kirsten_1:
     hide n10
 
     show n11 at sprite_show:
-        zoom 0.4 anchor(0.5,1.0) pos (193, 689)
+        zoom 0.382 anchor(0.5,1.0) pos(193, 652)
     n11 "I'm Leila. The Ultimate Artist."
 
     n "Oh, I should get to know them better. Maybe they can give me some tips, then I can save up some money without needing to hire an illustrator for my book. "
@@ -455,7 +454,7 @@ label kirsten_1:
     hide n11
 
     show n12 at sprite_show:
-        zoom 0.3 anchor(0.5,1.0) pos (1461, 664)
+        zoom 0.382 anchor(0.5,1.0) pos(1463, 690)
     n12 "Hi. I'm Drix. Ultimate Speed Eater."
 
     n "He looks approachable. He doesn't seem like the type to rot in a place like this. "
@@ -465,7 +464,7 @@ label kirsten_1:
     hide n12
 
     show n13 at sprite_show:
-        zoom 0.3 anchor(0.5,1.0) pos (440, 624)
+        zoom 0.382 anchor(0.5,1.0) pos(440, 691)
     n13 "Hi guys... uh.. I'm Shubhum... Ultimate Cyborg."
 
     n "Cyborg? I didn't even know those existed in real life. That's pretty cool. I wonder if I can get him to do some kind of brain scan? "
@@ -475,7 +474,7 @@ label kirsten_1:
     hide n13
 
     show n14 proud at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(950, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(950, 690)
     n14 "I already introduced myself, but I'm Param. Ultimate Entrepreneur. It's great meeting everyone here."
 
     n "Out of all of us here, he probably has the best chance at succeeding in life. As the current 'leader', I should get on his good side."
@@ -485,7 +484,7 @@ label kirsten_1:
     hide n14
 
     show n15 at sprite_show:
-        zoom 0.19 anchor(0.5,1.0) pos (840, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(849, 665)
     n15 "Hi everyone. I'm Benjamin. Ultimate Musician."
 
     n "I guess the pink highlights kind of speak for themselves. "
@@ -495,7 +494,7 @@ label kirsten_1:
     hide n15
 
     show n16 at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos (738, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(738, 683)
     n16 "I'm Diyon. Uh, Ultimate Doctor."
 
     n "Maybe I should ask him about the memory loss. He looks kind of scary though.. I'll talk to someone else first, then I'll ask him about it later. "
@@ -605,7 +604,7 @@ label kirsten_1:
 
     play sound sfx_loud1
     show n14 blood2 at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(833, 604)    
+        zoom 0.382 anchor(0.5,1.0) pos(776, 704)
     n14 "This is absurd! There's no way we'd participate in a killing game."with vpunch
 
     camera:
@@ -642,7 +641,7 @@ label kirsten_1:
         easein_cubic 0.5 pos (-1739, -485) zoom 2.2 
 
     show n08 think at sprite_show:
-        zoom 0.5 anchor(0.5,1.0) pos (1226, 900)    
+        zoom 0.382 anchor(0.5,1.0) pos(1224, 693)
     n "Why did Lukas jump to protect me? He doesn't even know who I am-"
 
     show n08 -think
@@ -671,7 +670,7 @@ label kirsten_1:
         easein_cubic 0.5 pos (-947, -471) zoom 2.2
 
     show n15 stress at sprite_show:
-        zoom 0.19 anchor(0.5,1.0) pos (840, 604)
+        zoom 0.382 anchor(0.5,1.0) pos(843, 657)
     n15 "Alright, guys. Uhm. Let's just- let's just look around first, okay? Clear our heads and everything."
     hide n15
 
@@ -688,9 +687,9 @@ label ranip_shubhum_1:
     play sound transition
     pause 0.3
     show n10 at sprite_show:
-        xpos 0.45 
+        xpos 0.25
     show n13 at sprite_show:
-        xpos 0.0 ypos -90
+        zoom 0.9 xpos 0.75
 
     n10 "You're the Ultimate Cyborg, right?"
 
@@ -733,10 +732,11 @@ label ranip_shubhum_1:
 label yuri_chloe_1:
     play sound transition
     pause 0.3
-    show n06 at sprite_show
+    show n06 at sprite_show:
+        xpos 0.25
 
     show n07 distress at sprite_show:
-        xpos 0.45
+        xpos 0.75
 
     play sound sfx_charm
     n06 "Don't worry guys, the alpha's gonna protect you, cause I lead the pack."
@@ -753,6 +753,7 @@ label yuri_chloe_1:
     show n07 puke:
         linear 0.1 yoffset 1000
     with vpunch
+    hide n07
 
 
     show n06 shock:
@@ -776,12 +777,12 @@ label param_ben_diyon_1:
     play sound transition
     pause 0.3
 
-    show n16 at sprite_show
+    show n16 at sprite_show:
+        zoom 0.8 xpos 0.18
     show n14 shirt blood at sprite_show:
-        xpos 0.55
-
+        zoom 0.8 xpos 0.5
     show n15 at sprite_show:
-        anchor(0.5,0) pos (0.5,54) zoom 0.95
+        zoom 0.8 xpos 0.82
 
     d "Param looks upset." 
     
@@ -835,9 +836,9 @@ label lukas_max_1:
     pause 0.3
 
     show n09 at sprite_show:
-        xpos 0.5
-
-    show n08 think at sprite_show
+        xpos 0.25
+    show n08 think at sprite_show:
+        xpos 0.75
     n09 "Why were you protecting Lythan earlier?"
 
     show n08 suggest
@@ -866,13 +867,14 @@ label zoe_drix_1:
     play sound transition
     pause 0.3
 
-    show n12 question at sprite_show
+    show n12 question at sprite_show:
+        xpos 0.25
     n12 "So.. uh.. how we feeling?" 
 
     d "Most people don't seem to realise Drix said anything. "
 
     show n03 judge at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n03 "Disgusted. That was messed up. Sean didn't even do anything." 
 
     n12 "Yeah.. poor guy." 
@@ -903,7 +905,8 @@ label kirsten_zach_1:
 
     n01 "He was just right there! Now he's- he's some kind of bear? How- how does that work? What is happening?" 
 
-    show n11 at sprite_show
+    show n11 at sprite_show:
+        xpos 0.75
     show n01 stress:
         xzoom -1
     d "Kirsten notices Leila standing alone. "
@@ -948,7 +951,7 @@ label kirsten_zach_1:
         easein_cubic 0.5 pos (-879, -504) zoom 2.2 
 
     show n14 shirt blood2 at sprite_show:
-        zoom 0.2 anchor(0.5,1.0) pos(833, 604)    
+        zoom 0.382 anchor(0.5,1.0) pos(835, 702)
 
     n "..."
     hide n14
@@ -965,10 +968,10 @@ label aster_ezra_1:
     pause 0.3
 
     show n02 observe at sprite_show:
-        xzoom -1
+        xpos 0.25 xzoom -1
 
     show n04 at sprite_show:
-        xpos 0.5
+        xpos 0.75
 
     d "Aster stares at Ezra. "
 
@@ -1063,7 +1066,7 @@ label hall_cont:
 
     n05 "Hey, Kirsten."
 
-    show n01 distress at jumpy
+    show n01 distress at jumpy_left
     n01 "Oh! Uhm, hi."
     show n01 stress
 
@@ -1250,14 +1253,15 @@ label chemistry_lab_1:
     d "Ben and Diyon briefly look up from the table."
 
     show n15 smile at sprite_show:
-        anchor(0.5,0) pos (0.83,54) zoom 0.95
+        zoom 0.8 xpos 0.18
     n15 "Hi, Lythan. Hi, Kirsten."
 
     show n16 at sprite_show:
-        xpos 0.33
+        zoom 0.8 xpos 0.5
     n16 "Oh. Hi."
 
-    show n01 at sprite_show
+    show n01 at sprite_show:
+        zoom 0.8 xpos 0.82
     n01 "What are you two doing in here?"
 
     n16 "Param told me to look into his memories, he says they're missing." 
@@ -1368,10 +1372,11 @@ label ben_1:
     play sound transition
     pause 0.3
     show n15 at sprite_show:
-        xpos 0.5
+        xpos 0.25
     n15 "What are you doing?"
 
-    show n01 at sprite_show
+    show n01 at sprite_show:
+        xpos 0.75
     n05 "We're just looking around."
 
     if cookery_room == True:
@@ -1409,7 +1414,7 @@ label kir_cont:
 
         n05 "Yeah."
 
-        show n01 smile at jumpy
+        show n01 smile at jumpy_left
 
         n01 "Oh, yay! Let's go to the cookery room then."
 
@@ -1457,11 +1462,11 @@ label free_time:
 
     play sound transition
     show n13 shock at sprite_show:
-        xpos -162 ypos -90
+        zoom 0.72 xpos 0.13
     n13 "I don't understand why you're still here if you think I'm AI."
 
     show n10 at sprite_show:
-        xpos 0.25
+        zoom 0.72 xpos 0.38
     n10 "Because I'm not gullible. I don't trust you." 
 
     n13 "But why though?" 
@@ -1493,8 +1498,9 @@ label free_time:
 
     n05 "Is everyone AI to you or something?"
 
-    show n02 inform with dissolve:
-        xpos 0.62
+    show n02 inform at sprite_show:
+        zoom 0.72 xpos 0.63
+    with dissolve
     d "Aster suddenly materializes behind you. "
 
     n02 "Well.. our Ultimate Conspiracy Theorist here could be right. How are we to know who's really 'real', and who isn't?"
@@ -1514,9 +1520,7 @@ label free_time:
 
     play sound sfx_charm
     show mc at sprite_show:
-        xpos 0.36
-    show n10:
-        easein_cubic 0.5 xpos 0.16
+        zoom 0.32 xpos 0.88 ypos 0.76
     d "Before any of you can say anything, there's a puff of smoke and Monochang appears before you."
 
     mc "Yes. That is where your dorms are. Each of you have your own dorms, matching your class number." 
@@ -1538,8 +1542,6 @@ label free_time:
 
     d "The other students give a small nod of their heads, and Monochang takes it as her sign to leave, disappearing into a puff of smoke."
     hide mc
-    show n10:
-        easein_cubic 0.5 xpos 0.25
 
     d "You cough, accidentally inhaling some of the smoke."
 
@@ -1562,7 +1564,7 @@ label free_time:
 
     n10 "Yeah, she has like- superpowers. Like a supervillain!" 
 
-    show n02 smile at jumpy
+    show n02 smile
     d "You glance over at Aster, who seems thoroughly entertained with the conversation."
 
     n05 "Whatever." 
@@ -1593,9 +1595,10 @@ label free_time:
     pause 0.3
     d "You begin to make your way down the stairs, and nearly ram straight into two students on their way up. " with hpunch
 
-    show n06 shock at sprite_show
+    show n06 shock at sprite_show:
+        xpos 0.25
     show n07 at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n06 "Oh. Sorry."
 
     n07 "..."
@@ -1643,7 +1646,7 @@ label free_time:
     play sound sfx_point
     n05 "Ezra?" with flash
 
-    show n04 arm doubt at jumpy
+    show n04 arm doubt at jumpy_left
     n04 "!"
 
     n05 "I haven't really seen you since we left the hall. How are you holding up?" 
@@ -1685,11 +1688,12 @@ label free_time:
 
     scene steamtable with dissolve
 
-    show n08 wave at sprite_show
+    show n08 wave at sprite_show:
+        xpos 0.25
     n08 "I can't believe that worked." 
 
     show n09 smile at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n09 "Right?" 
 
     n05 "?" 
@@ -1733,10 +1737,11 @@ label free_time:
     n "That looks a little awkward. "
 
     show n09 smile at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n09 "You messed it up, bro." 
 
-    show n08 suggest at sprite_show
+    show n08 suggest at sprite_show:
+        xpos 0.25
     n08 "Oh, did I?" 
 
     n09 "Yeah. It's like this." 
@@ -1752,10 +1757,10 @@ label free_time:
 
     d "The two of them briefly look at each other and immediately burst out laughing again. "
 
-    show n08 wave at jumpy
+    show n08 wave at jumpy_left
     n08 "You suck." 
     show n09 cat at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n09 "It was better." 
 
     n08 "No, it was not!" 
@@ -1819,11 +1824,12 @@ label free_time:
     d "With a running start, you just barely manage to cross over and get past the steam table. "
     hide n05 with dissolve
 
-    show n08 suggest at sprite_show
+    show n08 suggest at sprite_show:
+        xpos 0.25
     n08 "Hey! That was pretty good." 
 
     show n09 nerd at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n09 "Hmm.. I've seen better." 
 
     n05 "Shut up." 
@@ -1878,7 +1884,7 @@ label free_time:
     hide n05
 
     show n09 at sprite_show:
-        xpos 0.25
+        xpos 0.75
     n09 "What?"
 
     play sound sfx_gross
@@ -1893,9 +1899,8 @@ label free_time:
     show n09 cat
     n09 "Maybe."
 
-    show n08 defense at sprite_show
-    show n09 cat:
-        easein_cubic 0.3 xpos 0.5
+    show n08 defense at sprite_show:
+        xpos 0.25
     n08 "Why are your shoes off?"
 
     show n09 -cat
@@ -1905,7 +1910,7 @@ label free_time:
 
     n09 "Because it's freeing."
 
-    show n08 wave at jumpy 
+    show n08 wave at jumpy_left
     n08 "ahahahaha."
 
     hide n08 with dissolve
@@ -1916,14 +1921,14 @@ label free_time:
 
     play sound sfx_loud3
     show mc angry at sprite_show:
-        xpos 0.25
+        zoom 0.34 xpos 0.5 ypos 0.76
     d "Just as you're about to leave, Monochang suddenly appears looking rather furious." with vpunch
         
     mc "You know that this is very improper behaviour, right?" 
 
     d "The three of you fall silent as you look at the bear in front of you. "
 
-    show mc smart at jumpy
+    show mc smart
     mc "You should find the key, not just jump over. This is so dangerous." 
 
     d "She stands there, lecturing the three of you about breaking the rules of her game, emphasising how you should've found the key. "
@@ -1954,7 +1959,7 @@ label free_time:
 
     n05 "Oh. Can I see?"
 
-    show n11 -away at jumpy
+    show n11 -away at jumpy_left
     n11 "Uh.. No. You can't."
 
     n05 "Okay..?" 
@@ -2100,8 +2105,8 @@ label hall_investigation_cont:
 
     play sound sfx_loud3
     show mc up at sprite_show:
-        xpos 0.25 ypos 12
-        linear 0.5 ypos 1
+        zoom 0.34 xpos 0.25 ypos -0.2
+        linear 0.5 ypos 0.76
     d "Monochang suddenly drops down directly in front of you, and you instinctively take a step back." with vpunch
 
     n05 "How did you-?"
@@ -2170,10 +2175,11 @@ label hall_investigation_cont:
     d "Just then, the doors to the hall suddenly open, and Drix peers his head in. "
 
     show n12 at sprite_show:
-        xpos 0.5
+        xpos 0.25
     n12 "I told you someone would be in here." 
 
-    show n03 pout at sprite_show
+    show n03 pout at sprite_show:
+        xpos 0.75
     n03 "Whatever! I don't even care!"
 
     n12 "Ben said we should meet in the playground." 
@@ -2206,7 +2212,8 @@ label hall_investigation_cont:
     play sound sfx_point
     n05 "!"
 
-    show n03 judge at sprite_show
+    show n03 judge at sprite_show:
+        xpos 0.25
     n03 "Took you long enough. Let's go." 
 
     n05 "You guys waited?" 
@@ -2214,7 +2221,7 @@ label hall_investigation_cont:
     n03 "Obviously." 
 
     show n12 at sprite_show:
-        xpos 0.5
+        xpos 0.75
     n12 "She insisted." 
 
     show n03 sweat
@@ -2531,10 +2538,11 @@ label windows():
     scene stairs with dissolve
 
     show n03 greet at sprite_show:
-        xpos 0.5    
+        xpos 0.25
     n03 "Let's just check the first floor windows. They would be the same everywhere, right?" 
 
-    show n12 at sprite_show
+    show n12 at sprite_show:
+        xpos 0.75
     n12 "Yeah. Probably." 
 
     n05 "Shouldn't we check them all just to be safe?" 
@@ -2578,12 +2586,13 @@ label windows():
     d "Zoe picks up a nearby desk and throws it straight at the window. "
     hide desk
     show n12 yes at sprite_show:
-        xpos 0.5
+        xpos 0.25
     n12 "Ooh! Yes, girl!" 
 
     n "What the- "
 
-    show n03 greet at sprite_show
+    show n03 greet at sprite_show:
+        xpos 0.75
     d "Zoe looks rather encouraged by Drix's words as she laughs. "
 
     n03 "Wait- That was bad- that was bad. Let me try again." 
@@ -2632,13 +2641,13 @@ label basement:
     scene stairs with dissolve
 
     show n15 smile at sprite_show:
-        pos (531, 63) zoom 0.95 anchor(0.5,0)
+        xpos 0.25
 
 
     n15 "Why's it called the basement anyway? Aren't those underground." 
 
     show n14 shirt at sprite_show:
-        xpos 0.5
+        xpos 0.75
     d "You can tell that's Ben's little effort at trying to cheer Param up, or to at least get him to talk. "
 
     d "Param doesn't seem too interested in responding to Ben, still likely thinking about what happened that morning. "
@@ -2666,14 +2675,14 @@ label basement:
     n05 "What.. is that..?" 
 
     show n14 shirt at sprite_show:
-        xpos 0.5
+        zoom 0.8 xpos 0.18
 
     n14 "It looks like a wall." 
 
     n05 "How- Does the general public not see that? How is this school still in operation?" 
 
     show n15 at sprite_show:
-        pos (531, 63) zoom 0.95 anchor(0.5,0)
+        zoom 0.8 xpos 0.5
     n15 "We should probably stop thinking of this as a normal school. Monochang is a literal talking bear." 
 
     n05 "What do we do?" 
@@ -2681,8 +2690,9 @@ label basement:
     d "Ben looks out over at the small group of students who came with them. "
 
     show n15 stress:
-        easein_cubic 0.5 xpos 1000
-    show n11 away at sprite_show
+        easein_cubic 0.5 xpos 0.82
+    show n11 away at sprite_show:
+        zoom 0.8 xpos 0.5
     n15 "Hey.. can I borrow a hairclip?" 
 
     d "Leila looks reluctant. But understanding the situation, they slowly remove one of their hairclips, and hands it to Ben. "
@@ -2702,11 +2712,11 @@ label basement:
     n05 "So, we can likely touch it. But if it is a big box, there's nothing we can do about it anyway." 
 
     show n15 at sprite_show:
-        pos (531, 63) zoom 0.95 anchor(0.5,0)
+        xpos 0.25
     n15 "Does anyone want to touch it?" 
 
     show n14 shirt at sprite_show:
-        xpos 0.5
+        xpos 0.75
     d "Param doesn't say anything. He just walks up to the wall and tries to either knock it down, or find a secret place in the wall. "
     hide n14
     hide n15
@@ -2714,14 +2724,15 @@ label basement:
 
     d "You stay behind, mildly worried that there'll be some slow-acting effects to touching the wall. "
 
-    show n11 away at sprite_show
+    show n11 away at sprite_show:
+        xpos 0.25
     d "You pick up the hairclip and hand it back to Leila, who still looks annoyed at having their hairclip thrown. "
 
     if windows == False:
         n05 "I think you guys got it down here. I'll go check on Zoe and Drix." 
 
         show n15 stress at sprite_show:
-            xpos 0.5
+            xpos 0.75
         n15 "I don't think we got it. But, okay." 
 
         hide n15

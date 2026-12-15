@@ -307,6 +307,24 @@ transform jumpy:
         pause 0.6
         repeat
 
+transform jumpy_left:
+    xalign 0.25
+    yalign 1.0
+    block:
+        easein 0.12 yoffset -12
+        easeout 0.12 yoffset 0
+        pause 0.6
+        repeat
+
+transform jumpy_right:
+    xalign 0.75
+    yalign 1.0
+    block:
+        easein 0.12 yoffset -12
+        easeout 0.12 yoffset 0
+        pause 0.6
+        repeat
+
 transform item:
     xalign 0.5
     yalign 1.0
